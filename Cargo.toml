@@ -1,0 +1,24 @@
+[package]
+name = "aktina"
+version = "0.6.1"
+edition = "2021"
+rust-version = "1.89"
+description = "Solar and longwave radiation from satellite and reanalysis data: four-stream solar solver, ecCKD gases, built on ecRad and RTE+RRTMGP"
+license = "BSD-3-Clause AND Apache-2.0"
+authors = ["Michail Stamatis"]
+repository = "https://github.com/mixstam1821/aktina"
+keywords = ["radiation", "atmosphere", "solar", "climate", "radiative-transfer"]
+categories = ["science"]
+include = ["src/**", "data/gas-sw-g112.bin", "data/particles-sw-g112.bin", "data/gas-lw-g128.bin", "data/particles-lw-g128.bin", "data/ecckd-*.bin", "data/particles-*-ecckd.bin", "data/standard-atmospheres.bin", "README.md", "LICENSE", "THIRD_PARTY_LICENSES.md"]
+
+[dependencies]
+rayon = "1.10"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+
+[workspace]
+members = ["python", "app"]
+default-members = ["app"]

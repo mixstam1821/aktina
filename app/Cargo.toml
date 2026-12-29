@@ -1,0 +1,34 @@
+[package]
+name = "aktina-app"
+version = "0.6.1"
+edition = "2021"
+rust-version = "1.95"
+license = "BSD-3-Clause AND Apache-2.0"
+description = "Run the aktina radiation model on netCDF data, from a JSON configuration or a desktop interface"
+publish = false
+
+[[bin]]
+name = "aktina"
+path = "src/main.rs"
+
+[features]
+default = ["gui", "bundled-netcdf"]
+# Desktop interface. Without it the program still runs from JSON configurations.
+gui = ["dep:eframe", "dep:egui_plot", "dep:rfd"]
+# Compile netCDF and HDF5 into the program. Without it the system library is used.
+bundled-netcdf = ["netcdf/static"]
+
+[dependencies]
+aktina = { path = ".." }
+glob = "0.3"
+libc = "0.2"
+netcdf = "0.12"
+rayon = "1.10"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+eframe = { version = "0.38", optional = true, default-features = false, features = ["accesskit", "clipboard", "default_fonts", "glow", "links", "wayland", "x11"] }
+egui_plot = { version = "0.39", optional = true }
+rfd = { version = "0.17", optional = true }
+
+[dev-dependencies]
+tempfile = "3"

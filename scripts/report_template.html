@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>aktina against ground stations</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1f2a3a;--soft:#5a6675;--line:#dfe4ea;--grid:#e8ecf0;--blue:#2a78d6;--gray:#98a1ad;--sun:#b97800;--pick:#e9f1fc}
+@media (prefers-color-scheme:dark){:root{--bg:#12161c;--card:#1b2129;--ink:#e8edf3;--soft:#a3aebb;--line:#323b46;--grid:#29313b;--blue:#5a9bea;--gray:#7f8995;--sun:#f0b545;--pick:#22344b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:1240px;margin:0 auto;padding:24px 20px 60px}
+h1{font-size:28px;line-height:1.2;margin:0 0 4px}h2{font-size:17px;margin:0 0 2px}p{margin:0}.soft{color:var(--soft)}small,.small{font-size:14px}
+#bar{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;flex-wrap:wrap;gap:12px 16px;align-items:end;padding:14px 0 12px;margin-top:10px;border-bottom:1px solid var(--line)}
+label{display:grid;gap:3px;font-size:13px;color:var(--soft)}
+select,button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px;min-height:42px}
+button{cursor:pointer}button:hover,select:hover{border-color:var(--soft)}:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.with{display:flex;gap:4px}.with button{padding:8px 12px}
+#station{min-width:250px}
+#tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0}
+.tile,.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.tile b{display:block;font-size:27px;line-height:1.25;font-variant-numeric:tabular-nums}.tile span{font-size:14px;color:var(--soft)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+#cards{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}.card{grid-column:span 6;min-width:0}.wide{grid-column:1/-1}
+@media(max-width:860px){#tiles{grid-template-columns:1fr 1fr}#time{overflow-x:auto}#time svg{min-width:900px}.card{grid-column:1/-1}#station{min-width:0}#bar{position:static}}
+svg{display:block;width:100%;height:auto;margin-top:6px}svg text{font-size:12px;fill:var(--soft)}svg .ink{fill:var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--soft)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:6px 10px;border-bottom:1px solid var(--grid);white-space:nowrap}
+th{color:var(--soft);font-weight:500}th:first-child,td:first-child{text-align:left}.scroll{overflow-x:auto;margin-top:6px}tr.now td{background:var(--pick)}
+#tip{position:fixed;pointer-events:none;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 10px;font-size:13.5px;line-height:1.4;box-shadow:0 4px 14px #0003;display:none;z-index:9;white-space:pre}
+#note{margin-top:14px}.row{cursor:pointer}.row rect.hit{fill-opacity:.55}.row:hover rect.hit{fill:var(--pick)}
+footer{margin-top:26px;font-size:14px;color:var(--soft);display:grid;gap:8px;max-width:85ch}a{color:var(--blue)}
+</style>
+</head>
+<body>
+<main>
+<h1>aktina against ground stations</h1>
+<p class="soft">Solar and longwave radiation arriving at the ground: measured by BSRN stations, computed by aktina from MERRA-2 input, and MERRA-2's own radiation.</p>
+<div id="bar">
+  <label>Station<span class="with"><button id="prev" aria-label="Previous station">‹</button><select id="station"></select><button id="next" aria-label="Next station">›</button></span></label>
+  <label>Period<select id="period"></select></label>
+  <label>Quantity<select id="quantity"><option value="global">Solar, total</option><option value="direct">Solar, direct beam</option><option value="diffuse">Solar, diffuse</option><option value="longwave">Longwave down</option></select></label>
+  <label>Hours<select id="sky"><option value="all">All hours</option><option value="sun">Steady sunshine</option><option value="day">Daily means</option></select></label>
+  <button id="save">Download these values</button>
+</div>
+<p id="what" class="soft small" style="margin-top:12px"></p>
+<div id="tiles"></div>
+<div id="cards">
+  <section class="card wide" id="c-time"><h2>Hour by hour</h2><p class="soft small">Universal time. Move over the chart to read the values.</p><div class="legend" id="l-time"></div><div id="time"></div></section>
+  <section class="card" id="c-a"><h2>aktina against the measurements</h2><p class="soft small">Points on the line are perfect.</p><div id="scatter-a"></div></section>
+  <section class="card" id="c-m"><h2>MERRA-2 against the measurements</h2><p class="soft small">The same hours.</p><div id="scatter-m"></div></section>
+  <section class="card" id="c-hour"><h2>Average day</h2><p class="soft small">Mean of each hour, local solar time.</p><div class="legend" id="l-hour"></div><div id="hour"></div></section>
+  <section class="card" id="c-hist"><h2>How large are the differences?</h2><p class="soft small">Share of the values, by model minus measured.</p><div class="legend" id="l-hist"></div><div id="hist"></div></section>
+  <section class="card wide" id="c-bias"><h2>Bias of every station</h2><p class="soft small">Mean of model minus measured, for the chosen period, quantity and hours. Click a station to open it.</p><div class="legend" id="l-bias"></div><div id="bias"></div></section>
+  <section class="card wide"><h2>All numbers for this choice</h2><p class="soft small">W/m². Bias is model minus measured. Where MERRA-2 has the quantity, both models are compared in the same hours.</p><div class="scroll"><table id="table"></table></div></section>
+</div>
+<footer>
+<p><b>Steady sunshine</b> means hours in which the measured beam of the sun was strong and nearly constant, so no cloud crossed the sun. The models are then taken without clouds. This tests the radiation itself. In all other hours most of the difference comes from clouds: a station is a point, a grid cell is about 50 km wide.</p>
+<p id="far"></p>
+<p id="licence"></p>
+<p>Measurements: Baseline Surface Radiation Network (Driemel et al., 2018, <a href="https://doi.org/10.5194/essd-10-1491-2018">doi:10.5194/essd-10-1491-2018</a>); originals from the <a href="https://bsrn.awi.de">BSRN archive</a>. The stations in the USA are operated by NOAA (SURFRAD, <a href="https://doi.org/10.25921/rjq4-cq67">doi:10.25921/rjq4-cq67</a>). Input: MERRA-2, NASA GMAO. Made with <a href="https://github.com/mixstam1821/aktina">aktina</a>, report_bsrn.py.</p>
+</footer>
+</main>
+<div id="tip"></div>
+<script>
+const D=/*DATA*/null;
+const $=i=>document.getElementById(i),S=D.stations,names=Object.keys(S);
+const Q={global:"Solar, total",direct:"Solar, direct beam",diffuse:"Solar, diffuse",longwave:"Longwave down"},SK={all:"All hours",sun:"Steady sunshine",day:"Daily means"};
+// places in a row: time (half hours since 1970), period, sunshine, then the columns of report_bsrn.py
+const C={global:[3,7,15,11,17],direct:[4,8,0,12,0],diffuse:[5,9,0,13,0],longwave:[6,10,16,14,18]},TOA=19;
+const COL={m:"var(--ink)",a:"var(--blue)",b:"var(--gray)"},LAB={m:"measured",a:"aktina",b:"MERRA-2"};
+const st={station:"ALL",period:"ALL",quantity:"global",sky:"sun"};
+try{for(const [k,v] of new URLSearchParams(location.hash.slice(1)))if(k in st)st[k]=v}catch(e){}
+if(!(st.station in S))st.station="ALL";if(!(st.quantity in Q))st.quantity="global";if(!(st.sky in SK))st.sky="sun";if(st.period!=="ALL"&&!(st.period in D.periods))st.period="ALL";
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const sign=(v,d=1)=>v==null?"–":(v>0?"+":v<0?"−":"")+Math.abs(v).toFixed(d),num=(v,d=1)=>v==null?"–":v.toFixed(d).replace("-","−");
+const date=t=>new Date(t*18e5),when=(t,day)=>date(t).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"})+(day?"":", "+date(t).toISOString().slice(11,16));
+const per=()=>st.period==="ALL"?"ALL":D.periods[st.period];
+$("station").innerHTML='<option value="ALL">All stations</option>'+[["Europe and Africa",0],["USA",1]].map(([g,n])=>{const l=names.filter(s=>+S[s].noaa===n);return l.length?`<optgroup label="${g}">`+l.map(s=>`<option value="${s}">${esc(S[s].place)} (${s})</option>`).join("")+"</optgroup>":""}).join("");
+$("period").innerHTML='<option value="ALL">All periods</option>'+D.periods.map((p,i)=>`<option value="${i}">${esc(p)}</option>`).join("");
+const order=[...$("station").options].map(o=>o.value);
+
+// {t,s,p,m,a,b} for the choice; daily means need all 24 hours
+function values(station,q=st.quantity,sky=st.sky,all=false){
+  const c=C[q],out=[];
+  for(const s of station==="ALL"?names:[station]){
+    if(!S[s].rows)continue;
+    let r=S[s].rows.filter(x=>(st.period==="ALL"||x[1]===+st.period)&&(station!=="ALL"||Math.abs(S[s].above[D.periods[x[1]]])<=D.far));
+    const sun=sky==="sun"&&!all;
+    if(sun)r=r.filter(x=>x[2]);else if(sky==="all"&&!all&&q!=="longwave")r=r.filter(x=>x[TOA]>1);
+    let v=r.map(x=>({t:x[0],s,p:x[1],m:x[c[0]],a:x[c[sun?3:1]],b:c[2]?x[c[sun?4:2]]:null}));
+    if(all){out.push(...v);continue}
+    v=v.filter(x=>x.m!=null&&x.a!=null&&(!c[2]||x.b!=null));
+    if(sky==="day"){const g={};for(const x of v)(g[Math.floor(x.t/48)]??=[]).push(x);
+      v=Object.entries(g).filter(e=>e[1].length===24).map(([d,l])=>{const f=k=>l.reduce((z,x)=>z+x[k],0)/24;return{t:d*48+24,s,p:l[0].p,m:f("m"),a:f("a"),b:c[2]?f("b"):null}})}
+    out.push(...v)}
+  return out}
+function ticks(lo,hi,n=5){const d=(hi-lo||1)/n,p=10**Math.floor(Math.log10(d)),s=[1,2,5,10].map(k=>k*p).find(k=>k>=d),o=[];for(let v=Math.ceil(lo/s)*s;v<=hi+1e-9;v+=s)o.push(+v.toFixed(6));return o}
+const legend=(id,keys)=>$(id).innerHTML=keys.map(k=>`<span><i class="dot" style="background:${COL[k]}"></i>${LAB[k]}</span>`).join("");
+const tip=$("tip");
+function show(e,text){tip.textContent=text;tip.style.display="block";const w=tip.offsetWidth,h=tip.offsetHeight;tip.style.left=Math.min(e.clientX+14,innerWidth-w-8)+"px";tip.style.top=(e.clientY+h+24>innerHeight?e.clientY-h-12:e.clientY+16)+"px"}
+const hide=()=>tip.style.display="none";
+const empty=t=>`<p class="soft" style="padding:26px 0">${t}</p>`;
+
+function scatter(id,v,k){
+  const el=$(id);if(!v.length){el.innerHTML=empty("No values for this choice.");return}
+  const W=560,H=470,L=54,B=44,T=8,R=10,all=v.flatMap(x=>[x.m,x.a,x.b??x.a]);let lo=Math.min(...all),hi=Math.max(...all);const pad=(hi-lo||10)*.04;lo-=pad;hi+=pad;
+  const X=q=>L+(q-lo)/(hi-lo)*(W-L-R),Y=q=>H-B-(q-lo)/(hi-lo)*(H-B-T),tk=ticks(lo,hi);
+  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${LAB[k]} against measured">`+tk.map(t=>`<path d="M${X(t)} ${T}V${H-B}M${L} ${Y(t)}H${W-R}" stroke="var(--grid)"/><text x="${X(t)}" y="${H-B+18}" text-anchor="middle">${num(t,0)}</text><text x="${L-7}" y="${Y(t)+4}" text-anchor="end">${num(t,0)}</text>`).join("")+
+   `<path d="M${X(lo)} ${Y(lo)}L${X(hi)} ${Y(hi)}" stroke="var(--soft)" stroke-width="1.3"/>`+`<g fill="${COL[k]}" fill-opacity="${v.length>600?.35:.6}">`+v.map(x=>`<circle cx="${X(x.m).toFixed(1)}" cy="${Y(x[k]).toFixed(1)}" r="${v.length>600?3.4:4.5}"/>`).join("")+`</g><text x="${(L+W-R)/2}" y="${H-6}" text-anchor="middle">measured, W/m²</text><text transform="translate(13 ${(H-B)/2}) rotate(-90)" text-anchor="middle">${LAB[k]}, W/m²</text></svg>`;
+  const g=el.querySelector("svg");
+  g.onmousemove=e=>{const b=g.getBoundingClientRect(),x=(e.clientX-b.left)*W/b.width,y=(e.clientY-b.top)*H/b.height;let best=null,d=225;for(const p of v){const z=(X(p.m)-x)**2+(Y(p[k])-y)**2;if(z<d){d=z;best=p}}
+    best?show(e,`${S[best.s].place}\n${when(best.t,st.sky==="day")}\nmeasured ${num(best.m)}\n${LAB[k]} ${num(best[k])} (${sign(best[k]-best.m)})`):hide()};g.onmouseleave=hide}
+
+function lines(id,sets,opt){ // sets: panels of {name,x:[...],series:{m,a,b}}
+  const el=$(id),W=opt.w,H=opt.h,L=50,B=opt.bottom??40,T=opt.top??22,gap=22,n=sets.length,pw=(W-L-18-gap*(n-1))/n;
+  const all=sets.flatMap(p=>Object.values(p.series).flat()).filter(v=>v!=null);if(!all.length){el.innerHTML=empty("No values for this choice.");return}
+  let lo=Math.min(...all),hi=Math.max(...all);if(opt.zero)lo=Math.min(0,lo);const pad=(hi-lo||10)*.05;hi+=pad;if(!opt.zero)lo-=pad;
+  const Y=q=>H-B-(q-lo)/(hi-lo)*(H-B-T);let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${opt.label}">`;const xs=[];
+  sets.forEach((p,i)=>{const x0=L+i*(pw+gap),a=p.x[0],z=p.x[p.x.length-1],X=q=>x0+(q-a)/(z-a||1)*pw;xs.push([x0,X,p]);
+    s+=ticks(lo,hi).map(t=>`<path d="M${x0} ${Y(t)}h${pw}" stroke="var(--grid)"/>`+(i?"":`<text x="${L-7}" y="${Y(t)+4}" text-anchor="end">${num(t,0)}</text>`)).join("");
+    s+=opt.xt(p,X).map(([q,l])=>`<text x="${q}" y="${H-B+18}" text-anchor="middle">${l}</text>`).join("");if(p.name)s+=`<text class="ink" x="${x0}" y="13" font-weight="600">${esc(p.name)}</text>`;
+    for(const k of ["b","a","m"]){const y=p.series[k];if(!y||!y.some(v=>v!=null))continue;
+      if(k==="m"&&!opt.lineM)s+=`<g fill="${COL.m}">`+y.map((v,j)=>v==null?"":`<circle cx="${X(p.x[j]).toFixed(1)}" cy="${Y(v).toFixed(1)}" r="${opt.r??3}"/>`).join("")+"</g>";
+      else{let d="",on=false;y.forEach((v,j)=>{if(v==null){on=false;return}d+=(on?"L":"M")+X(p.x[j]).toFixed(1)+" "+Y(v).toFixed(1);on=true});s+=`<path d="${d}" fill="none" stroke="${COL[k]}" stroke-width="2.2" stroke-linejoin="round"/>`}}});
+  el.innerHTML=s+`<path id="${id}-x" stroke="var(--soft)" stroke-dasharray="3 3" d=""/></svg>`;const g=el.querySelector("svg"),cr=$(id+"-x");
+  g.onmousemove=e=>{const b=g.getBoundingClientRect(),x=(e.clientX-b.left)*W/b.width;for(const [x0,X,p] of xs)if(x>=x0-8&&x<=x0+pw+8){let j=0;p.x.forEach((q,i)=>{if(Math.abs(X(q)-x)<Math.abs(X(p.x[j])-x))j=i});cr.setAttribute("d",`M${X(p.x[j])} ${T}V${H-B}`);
+    show(e,opt.head(p.x[j])+["m","a","b"].filter(k=>p.series[k]&&p.series[k][j]!=null).map(k=>`\n${LAB[k]} ${num(p.series[k][j])}`).join(""));return}hide();cr.setAttribute("d","")};g.onmouseleave=()=>{hide();cr.setAttribute("d","")}}
+
+function time(){
+  const one=st.station!=="ALL"&&S[st.station].rows;$("c-time").hidden=!one;if(!one)return;
+  const v=values(st.station,st.quantity,"all",true),ps=[...new Set(v.map(x=>x.p))];const hasB=C[st.quantity][2]>0;legend("l-time",hasB?["m","a","b"]:["m","a"]);
+  lines("time",ps.map(p=>{const r=v.filter(x=>x.p===p);return{name:D.periods[p],x:r.map(x=>x.t),series:{m:r.map(x=>x.m),a:r.map(x=>x.a),...(hasB?{b:r.map(x=>x.b)}:{})}}}),{w:1180,h:330,zero:st.quantity!=="longwave",r:ps.length>2?2.4:3.2,label:"hour by hour",head:t=>when(t),
+    xt:(p,X)=>p.x.filter(t=>t%48===25).map(t=>[X(t),date(t).toLocaleDateString("en-GB",{day:"numeric",month:"short",timeZone:"UTC"})])})}
+
+function hour(v){
+  $("c-hour").hidden=st.sky==="day";if(st.sky==="day")return;
+  const g=Array.from({length:24},()=>[]);for(const x of v){const h=((x.t/2+S[x.s].lon/15)%24+24)%24;g[Math.floor(h)].push(x)}
+  const k0=g.findIndex(l=>l.length>1),k1=23-[...g].reverse().findIndex(l=>l.length>1);const hasB=C[st.quantity][2]>0;legend("l-hour",hasB?["m","a","b"]:["m","a"]);
+  if(k0<0||k1<=k0){$("hour").innerHTML=empty("Too few values.");return}
+  const f=k=>g.slice(k0,k1+1).map(l=>l.length>1?l.reduce((z,x)=>z+x[k],0)/l.length:null),x=g.map((_,i)=>i+.5).slice(k0,k1+1);
+  lines("hour",[{x,series:{m:f("m"),a:f("a"),...(hasB?{b:f("b")}:{})}}],{w:560,h:330,top:10,r:4.2,zero:st.quantity!=="longwave",label:"average day",head:t=>`${Math.floor(t)}:00 to ${Math.floor(t)+1}:00, ${g[Math.floor(t)].length} values`,xt:(p,X)=>p.x.filter(t=>Math.floor(t)%3===0).map(t=>[X(t),Math.floor(t)+" h"])})}
+
+function hist(v){
+  const el=$("hist"),hasB=C[st.quantity][2]>0,ks=hasB?["a","b"]:["a"];legend("l-hist",ks);if(v.length<5){el.innerHTML=empty("Too few values.");return}
+  const e=ks.map(k=>v.map(x=>x[k]-x.m)),ab=e.flat().map(Math.abs).sort((p,q)=>p-q),m=ab[Math.floor(ab.length*.97)]||1,step=[1,2,4,5,10,20,25,50,100].find(s=>m/s<=8)||100,n=Math.min(8,Math.ceil(m/step)),bins=2*n+1;
+  const c=e.map(l=>{const o=Array(bins).fill(0);for(const x of l)o[Math.max(0,Math.min(bins-1,Math.round(x/step)+n))]++;return o.map(z=>100*z/l.length)});
+  const W=560,H=330,L=42,B=44,T=10,top=Math.max(...c.flat())*1.08,bw=(W-L-8)/bins,Y=q=>H-B-q/top*(H-B-T),w=(bw-5)/ks.length;
+  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="distribution of differences">`+ticks(0,top,4).map(t=>`<path d="M${L} ${Y(t)}H${W-8}" stroke="var(--grid)"/><text x="${L-6}" y="${Y(t)+4}" text-anchor="end">${num(t,0)} %</text>`).join("")+
+   Array.from({length:bins},(_,i)=>{const d=(i-n)*step,name=i===0?`${num(d+step/2,step<5?1:0)} or less`:i===bins-1?`${num(d-step/2,step<5?1:0)} or more`:`${num(d-step/2,step<5?1:0)} to ${num(d+step/2,step<5?1:0)}`;
+     return c.map((o,j)=>{const x=L+i*bw+2.5+j*w,h=H-B-Y(o[i]);return h>0?`<rect data-t="${LAB[ks[j]]}: ${o[i].toFixed(1)} % of the values\n${name} W/m²" x="${x.toFixed(1)}" y="${Y(o[i]).toFixed(1)}" width="${(w-1).toFixed(1)}" height="${h.toFixed(1)}" rx="2" fill="${COL[ks[j]]}"/>`:""}).join("")+(i%2===n%2?`<text x="${L+(i+.5)*bw}" y="${H-B+18}" text-anchor="middle">${i===0?"≤ ":i===bins-1?"≥ ":""}${sign(d,0)||0}</text>`:"")}).join("")+
+   `<text x="${(L+W)/2}" y="${H-6}" text-anchor="middle">model minus measured, W/m²</text></svg>`;
+  el.querySelectorAll("rect").forEach(r=>{r.onmousemove=ev=>show(ev,r.dataset.t);r.onmouseleave=hide})}
+
+function bias(){
+  const l=order.filter(s=>s!=="ALL").map(s=>[s,D.stats[s]?.[per()]?.[st.sky]?.[st.quantity]]).filter(x=>x[1]),el=$("bias"),hasB=C[st.quantity][2]>0;legend("l-bias",hasB?["a","b"]:["a"]);
+  if(!l.length){el.innerHTML=empty("No values for this choice.");return}
+  const W=1180,L=250,R=150,h=30,H=l.length*h+44,q=l.flatMap(x=>[x[1][2],x[1][5]??0,0]);let lo=Math.min(...q),hi=Math.max(...q);const p=(hi-lo||10)*.05;lo-=p;hi+=p;const X=v=>L+(v-lo)/(hi-lo)*(W-L-R);
+  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="bias of every station" style="min-width:640px">`+ticks(lo,hi,8).map(t=>`<path d="M${X(t)} 2V${H-34}" stroke="${t===0?"var(--soft)":"var(--grid)"}"/><text x="${X(t)}" y="${H-16}" text-anchor="middle">${sign(t,0)||0}</text>`).join("")+l.map(([s,v],i)=>{const y=i*h+h/2+4,far=isFar(s);return `<g class="row" data-s="${s}" tabindex="0" role="button" aria-label="${esc(S[s].place)}"><rect class="hit" x="0" y="${y-h/2}" width="${W}" height="${h}" fill="${s===st.station?"var(--pick)":"transparent"}"/><text class="ink" x="${L-14}" y="${y+4}" text-anchor="end">${esc(S[s].place)}${far?" *":""}</text>`+(v[5]!=null?`<path d="M${X(v[2])} ${y}H${X(v[5])}" stroke="var(--line)" stroke-width="3"/><circle cx="${X(v[5])}" cy="${y}" r="6" fill="${COL.b}"/>`:"")+`<circle cx="${X(v[2])}" cy="${y}" r="6" fill="${COL.a}"/><text x="${W-R+16}" y="${y+4}">${sign(v[2])}${v[5]!=null?` / ${sign(v[5])}`:""}, ${v[0]} ${st.sky==="day"?"d":"h"}</text></g>`}).join("")+
+   "</svg>";
+  el.style.overflowX="auto";
+  el.querySelectorAll(".row").forEach(g=>{const s=g.dataset.s,v=l.find(x=>x[0]===s)[1];g.onclick=()=>{st.station=s;draw();scrollTo({top:0,behavior:"smooth"})};g.onkeydown=e=>{if(e.key==="Enter")g.onclick()};
+    g.onmousemove=e=>show(e,`${S[s].place}\nmeasured ${num(v[1])}\naktina ${sign(v[2])}, RMSE ${num(v[3])}`+(v[5]!=null?`\nMERRA-2 ${sign(v[5])}, RMSE ${num(v[6])}`:""));g.onmouseleave=hide})}
+const isFar=s=>Object.entries(S[s].above).some(([p,a])=>(st.period==="ALL"||p===per())&&Math.abs(a)>D.far);
+
+function table(){
+  const z=D.stats[st.station]?.[per()]||{};
+  $("table").innerHTML="<tr><th>Hours</th><th style='text-align:left'>Quantity</th><th>Number</th><th>Measured</th><th>aktina bias</th><th>RMSE</th><th>r</th><th>MERRA-2 bias</th><th>RMSE</th><th>r</th></tr>"+
+   Object.keys(SK).flatMap(k=>Object.keys(Q).map(q=>{const v=z[k]?.[q];return v?`<tr${k===st.sky&&q===st.quantity?' class="now"':""}><td>${SK[k]}</td><td style="text-align:left">${Q[q]}</td><td>${v[0]}</td><td>${num(v[1])}</td><td>${sign(v[2])}</td><td>${num(v[3])}</td><td>${num(v[4],3)}</td><td>${sign(v[5])}</td><td>${num(v[6])}</td><td>${num(v[7],3)}</td></tr>`:""})).join("")}
+
+function draw(){
+  hide();for(const k in st)$(k).value=st[k];try{history.replaceState(null,"","#"+new URLSearchParams(st))}catch(e){}
+  const z=D.stats[st.station]?.[per()]?.[st.sky]?.[st.quantity],s=S[st.station],v=values(st.station),hasB=C[st.quantity][2]>0,no=s&&!s.rows;
+  $("what").textContent=(s?`${s.place}: ${num(Math.abs(s.lat),2)}° ${s.lat<0?"S":"N"}, ${num(Math.abs(s.lon),2)}° ${s.lon<0?"W":"E"}, ${s.height} m. The grid cell lies ${[...new Set(Object.entries(s.above).filter(e=>st.period==="ALL"||e[0]===per()).map(e=>e[1]))].map(a=>`${Math.abs(a)} m ${a<0?"lower":"higher"}`).slice(0,1).join("")||"at the same height"}. `:"All stations together. ")+
+    (no?"The hourly values of this station are not on this page, because BSRN does not allow passing them on. Its statistics are complete.":(!s&&D.public)?"The numbers include every station; the points show NOAA's stations only.":"");
+  $("tiles").innerHTML=z?[[st.sky==="day"?"days compared":"hours compared",z[0].toLocaleString("en-GB")],["measured mean, W/m²",num(z[1])],["aktina, bias",sign(z[2]),"a"],["aktina, typical error (RMSE)",num(z[3]),"a"],...(z[5]!=null?[["MERRA-2, bias",sign(z[5]),"b"],["MERRA-2, typical error (RMSE)",num(z[6]),"b"]]:[])].map(([l,n,k])=>`<div class="tile"><b>${n}</b><span>${k?`<i class="dot" style="background:${COL[k]}"></i>`:""}${l}</span></div>`).join(""):`<div class="tile"><span>No values for this choice. ${st.sky==="sun"?"There was no hour of steady sunshine, or the instrument was not working. Try All hours.":"Try another period or quantity."}</span></div>`;
+  for(const c of ["c-a","c-m","c-hour","c-hist"])$(c).hidden=no;$("save").disabled=!!no||!v.length;
+  time();if(!no){scatter("scatter-a",v,"a");$("c-m").hidden=!hasB;if(hasB)scatter("scatter-m",v,"b");hour(v);hist(v)}
+  bias();table()}
+for(const k in st)$(k).onchange=e=>{st[k]=e.target.value;draw()};
+const step=d=>{const i=order.indexOf(st.station);st.station=order[(i+d+order.length)%order.length];draw()};$("prev").onclick=()=>step(-1);$("next").onclick=()=>step(1);
+$("save").onclick=()=>{const c="station,time_utc,measured,aktina,merra2\n"+values(st.station).map(x=>[x.s,date(x.t).toISOString().slice(0,16),x.m,x.a,x.b??""].map(z=>typeof z==="number"?+z.toFixed(2):z).join(",")).join("\n");
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([c],{type:"text/csv"}));a.download=`${st.station}_${st.quantity}_${st.sky}.csv`;a.click();URL.revokeObjectURL(a.href)};
+const far=names.filter(s=>Object.values(S[s].above).some(a=>Math.abs(a)>D.far));
+$("far").innerHTML=far.length?`<b>*</b> ${far.map(s=>esc(S[s].place)).join(" and ")}: the grid cell lies more than ${D.far} m above or below the station, so ${far.length>1?"these are":"this is"} not part of “All stations”. Higher air is thinner and colder.`:"";
+$("licence").textContent=D.public?"The hourly values on this page come from NOAA's stations only. BSRN data of other stations are free for research, but need a read account and may not be passed on; their statistics are shown.":"This page contains hourly values of BSRN stations. BSRN does not allow passing its data on without its agreement: keep this page to yourself, and make one with --public for the web.";
+draw();
+</script>
+</body>
+</html>

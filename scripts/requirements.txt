@@ -1,0 +1,7 @@
+earthaccess
+matplotlib
+netCDF4
+numpy
+pandas
+pvlib>=0.13
+requests

@@ -1,0 +1,769 @@
+station,period,hours,quantity,number,measured,aktina bias,aktina RMSE,aktina r,MERRA-2 bias,MERRA-2 RMSE,MERRA-2 r
+ALL,ALL,all hours,"solar, total",1774,307.64,11.96,100.08,0.932,17.61,103.93,0.928
+ALL,ALL,all hours,"solar, direct beam",1768,200.14,6.57,136.52,0.838,,,
+ALL,ALL,all hours,"solar, diffuse",1774,107.59,5.5,73.47,0.73,,,
+ALL,ALL,all hours,longwave down,3525,306.11,-6.87,21.77,0.926,-9.92,23.63,0.923
+ALL,ALL,steady sunshine,"solar, total",293,603.99,-3.15,13.08,0.999,3.6,24.96,0.995
+ALL,ALL,steady sunshine,"solar, direct beam",293,523.02,-8.37,24.62,0.995,,,
+ALL,ALL,steady sunshine,"solar, diffuse",293,80.97,5.22,14.82,0.879,,,
+ALL,ALL,steady sunshine,longwave down,221,321.43,-2.46,7.3,0.993,-7.45,11.5,0.99
+ALL,ALL,daily means,"solar, total",146,152.55,5.91,34.18,0.951,8.81,34.04,0.953
+ALL,ALL,daily means,"solar, direct beam",143,96.12,3.72,48.53,0.865,,,
+ALL,ALL,daily means,"solar, diffuse",146,53.32,2.33,23.74,0.789,,,
+ALL,ALL,daily means,longwave down,144,306.84,-6.95,14.43,0.97,-10.02,16.77,0.969
+ALL,10–12 November 2025,all hours,"solar, total",426,193.33,34.79,105.94,0.843,41.18,111.6,0.836
+ALL,10–12 November 2025,all hours,"solar, direct beam",426,104.87,41.9,120.63,0.744,,,
+ALL,10–12 November 2025,all hours,"solar, diffuse",426,88.46,-7.11,52.5,0.685,,,
+ALL,10–12 November 2025,all hours,longwave down,1007,299.53,-10.87,23.89,0.854,-13.7,25.67,0.85
+ALL,10–12 November 2025,steady sunshine,"solar, total",19,372.55,1.21,7.14,0.999,16.26,40.54,0.959
+ALL,10–12 November 2025,steady sunshine,"solar, direct beam",19,313.81,1.84,7.66,0.998,,,
+ALL,10–12 November 2025,steady sunshine,"solar, diffuse",19,58.75,-0.63,3.75,0.943,,,
+ALL,10–12 November 2025,steady sunshine,longwave down,17,279.68,-5.45,6.06,0.997,-10.31,10.9,0.996
+ALL,10–12 November 2025,daily means,"solar, total",41,82.53,14.74,33.67,0.806,17.45,34.67,0.813
+ALL,10–12 November 2025,daily means,"solar, direct beam",41,45.21,17.98,38.02,0.754,,,
+ALL,10–12 November 2025,daily means,"solar, diffuse",41,37.33,-3.24,13.79,0.617,,,
+ALL,10–12 November 2025,daily means,longwave down,41,299.47,-11.24,16.78,0.938,-14.17,19.0,0.937
+ALL,10–12 January 2026,all hours,"solar, total",358,183.78,20.37,69.97,0.919,21.07,72.65,0.913
+ALL,10–12 January 2026,all hours,"solar, direct beam",356,99.84,29.11,93.64,0.821,,,
+ALL,10–12 January 2026,all hours,"solar, diffuse",358,83.99,-8.65,48.04,0.711,,,
+ALL,10–12 January 2026,all hours,longwave down,864,271.62,-11.11,23.02,0.879,-15.1,25.55,0.875
+ALL,10–12 January 2026,steady sunshine,"solar, total",26,418.83,-6.95,8.56,0.999,-9.61,16.32,0.995
+ALL,10–12 January 2026,steady sunshine,"solar, direct beam",26,365.38,-8.39,9.84,0.999,,,
+ALL,10–12 January 2026,steady sunshine,"solar, diffuse",26,53.45,1.44,2.79,0.946,,,
+ALL,10–12 January 2026,steady sunshine,longwave down,25,234.81,-3.37,6.2,0.989,-11.31,12.68,0.988
+ALL,10–12 January 2026,daily means,"solar, total",36,76.19,8.4,20.35,0.904,8.7,20.58,0.903
+ALL,10–12 January 2026,daily means,"solar, direct beam",35,38.57,12.38,27.15,0.823,,,
+ALL,10–12 January 2026,daily means,"solar, diffuse",36,34.84,-3.62,11.64,0.639,,,
+ALL,10–12 January 2026,daily means,longwave down,36,271.62,-11.11,15.77,0.951,-15.1,18.92,0.949
+ALL,1–3 March 2026,all hours,"solar, total",429,289.58,22.16,97.43,0.912,24.37,106.28,0.897
+ALL,1–3 March 2026,all hours,"solar, direct beam",428,164.5,3.2,113.2,0.829,,,
+ALL,1–3 March 2026,all hours,"solar, diffuse",429,123.89,19.34,71.45,0.821,,,
+ALL,1–3 March 2026,all hours,longwave down,862,288.62,-4.63,23.44,0.817,-8.73,25.24,0.808
+ALL,1–3 March 2026,steady sunshine,"solar, total",62,534.6,-9.54,13.56,0.998,-11.6,28.22,0.988
+ALL,1–3 March 2026,steady sunshine,"solar, direct beam",62,457.76,-16.43,23.74,0.994,,,
+ALL,1–3 March 2026,steady sunshine,"solar, diffuse",62,76.86,6.88,13.01,0.891,,,
+ALL,1–3 March 2026,steady sunshine,longwave down,51,267.39,-0.54,7.34,0.979,-6.99,9.79,0.981
+ALL,1–3 March 2026,daily means,"solar, total",33,144.04,11.85,31.62,0.769,13.29,33.92,0.735
+ALL,1–3 March 2026,daily means,"solar, direct beam",33,80.9,3.11,32.02,0.823,,,
+ALL,1–3 March 2026,daily means,"solar, diffuse",33,63.14,8.74,20.9,0.802,,,
+ALL,1–3 March 2026,daily means,longwave down,34,290.62,-4.52,13.43,0.924,-8.61,16.02,0.916
+ALL,10–12 July 2026,all hours,"solar, total",561,487.31,-18.54,112.98,0.94,-7.68,112.68,0.939
+ALL,10–12 July 2026,all hours,"solar, direct beam",558,364.2,-32.21,180.34,0.819,,,
+ALL,10–12 July 2026,all hours,"solar, diffuse",561,124.72,13.52,97.98,0.653,,,
+ALL,10–12 July 2026,all hours,longwave down,792,371.14,0.4,14.4,0.879,-0.78,15.55,0.87
+ALL,10–12 July 2026,steady sunshine,"solar, total",186,676.65,-0.93,13.89,0.999,9.23,22.6,0.997
+ALL,10–12 July 2026,steady sunshine,"solar, direct beam",186,588.18,-6.72,27.34,0.994,,,
+ALL,10–12 July 2026,steady sunshine,"solar, diffuse",186,88.46,5.79,16.94,0.845,,,
+ALL,10–12 July 2026,steady sunshine,longwave down,128,365.42,-2.65,7.63,0.956,-6.49,11.96,0.937
+ALL,10–12 July 2026,daily means,"solar, total",36,316.44,-12.07,46.0,0.674,-5.02,43.05,0.683
+ALL,10–12 July 2026,daily means,"solar, direct beam",34,231.51,-21.8,80.04,0.641,,,
+ALL,10–12 July 2026,daily means,"solar, diffuse",36,81.01,8.74,39.15,0.582,,,
+ALL,10–12 July 2026,daily means,longwave down,33,371.14,0.4,10.05,0.925,-0.78,11.08,0.929
+BON,ALL,all hours,"solar, total",146,277.35,8.68,118.44,0.889,13.7,119.14,0.89
+BON,ALL,all hours,"solar, direct beam",146,143.49,3.73,134.54,0.777,,,
+BON,ALL,all hours,"solar, diffuse",146,133.81,5.01,78.28,0.802,,,
+BON,ALL,all hours,longwave down,288,303.38,-11.64,27.98,0.924,-14.65,31.03,0.918
+BON,ALL,steady sunshine,"solar, total",9,631.3,-12.33,12.71,1.0,-0.5,19.82,0.997
+BON,ALL,steady sunshine,"solar, direct beam",9,545.04,-25.65,29.03,0.998,,,
+BON,ALL,steady sunshine,"solar, diffuse",9,86.26,13.31,17.49,0.801,,,
+BON,ALL,steady sunshine,longwave down,9,359.24,2.53,5.15,0.997,3.19,6.96,0.994
+BON,ALL,daily means,"solar, total",11,150.86,1.92,41.02,0.902,5.2,39.06,0.911
+BON,ALL,daily means,"solar, direct beam",11,79.35,1.84,47.49,0.831,,,
+BON,ALL,daily means,"solar, diffuse",11,71.48,0.11,16.75,0.925,,,
+BON,ALL,daily means,longwave down,12,303.38,-11.64,20.76,0.965,-14.65,23.88,0.962
+BON,10–12 November 2025,all hours,"solar, total",33,255.41,-36.93,91.25,0.892,-35.41,98.04,0.868
+BON,10–12 November 2025,all hours,"solar, direct beam",33,147.79,-22.46,82.95,0.878,,,
+BON,10–12 November 2025,all hours,"solar, diffuse",33,107.7,-14.55,50.89,0.791,,,
+BON,10–12 November 2025,all hours,longwave down,72,255.66,-8.07,20.14,0.751,-12.74,23.52,0.714
+BON,10–12 November 2025,steady sunshine,"solar, total",1,329.34,-7.38,7.38,,38.54,38.54,
+BON,10–12 November 2025,steady sunshine,"solar, direct beam",1,271.83,-6.8,6.8,,,,
+BON,10–12 November 2025,steady sunshine,"solar, diffuse",1,57.5,-0.57,0.57,,,,
+BON,10–12 November 2025,steady sunshine,longwave down,1,272.6,-8.36,8.36,,-11.36,11.36,
+BON,10–12 November 2025,daily means,"solar, total",3,117.12,-16.98,24.05,0.811,-16.28,23.88,0.819
+BON,10–12 November 2025,daily means,"solar, direct beam",3,67.74,-10.29,18.34,0.944,,,
+BON,10–12 November 2025,daily means,"solar, diffuse",3,49.41,-6.72,12.66,0.618,,,
+BON,10–12 November 2025,daily means,longwave down,3,255.66,-8.07,8.88,0.645,-12.74,14.05,0.528
+BON,10–12 January 2026,all hours,"solar, total",30,166.97,70.72,127.81,0.764,60.06,116.59,0.76
+BON,10–12 January 2026,all hours,"solar, direct beam",30,60.18,90.23,183.65,0.212,,,
+BON,10–12 January 2026,all hours,"solar, diffuse",30,106.79,-19.51,75.56,0.473,,,
+BON,10–12 January 2026,all hours,longwave down,72,266.64,-20.3,37.04,0.413,-23.88,40.12,0.39
+BON,10–12 January 2026,daily means,"solar, total",3,69.64,29.39,40.93,-0.871,24.95,37.65,-0.788
+BON,10–12 January 2026,daily means,"solar, direct beam",3,25.07,37.6,56.97,-0.987,,,
+BON,10–12 January 2026,daily means,"solar, diffuse",3,44.57,-8.2,18.23,0.01,,,
+BON,10–12 January 2026,daily means,longwave down,3,266.64,-20.3,29.46,0.259,-23.88,32.45,0.254
+BON,1–3 March 2026,all hours,"solar, total",35,178.64,77.77,143.81,0.806,83.34,158.42,0.787
+BON,1–3 March 2026,all hours,"solar, direct beam",35,27.62,39.22,146.94,-0.07,,,
+BON,1–3 March 2026,all hours,"solar, diffuse",35,151.02,38.55,82.83,0.859,,,
+BON,1–3 March 2026,all hours,longwave down,72,301.08,-22.67,33.96,0.764,-27.28,37.86,0.748
+BON,1–3 March 2026,daily means,"solar, total",2,116.13,41.07,61.35,,47.9,65.82,
+BON,1–3 March 2026,daily means,"solar, direct beam",2,20.11,27.38,60.9,,,,
+BON,1–3 March 2026,daily means,"solar, diffuse",2,96.03,13.69,16.29,,,,
+BON,1–3 March 2026,daily means,longwave down,3,301.08,-22.67,26.23,0.916,-27.28,30.44,0.912
+BON,10–12 July 2026,all hours,"solar, total",48,433.41,-49.11,107.97,0.956,-32.29,98.85,0.958
+BON,10–12 July 2026,all hours,"solar, direct beam",48,277.09,-58.21,116.2,0.929,,,
+BON,10–12 July 2026,all hours,"solar, diffuse",48,156.1,9.32,91.04,0.824,,,
+BON,10–12 July 2026,all hours,longwave down,72,390.13,4.49,14.2,0.828,5.31,15.99,0.777
+BON,10–12 July 2026,steady sunshine,"solar, total",8,669.04,-12.95,13.22,1.0,-5.38,16.01,0.998
+BON,10–12 July 2026,steady sunshine,"solar, direct beam",8,579.19,-28.0,30.7,0.999,,,
+BON,10–12 July 2026,steady sunshine,"solar, diffuse",8,89.86,15.05,18.55,0.628,,,
+BON,10–12 July 2026,steady sunshine,longwave down,8,370.07,3.89,4.59,0.956,5.01,6.19,0.898
+BON,10–12 July 2026,daily means,"solar, total",3,288.96,-32.76,37.52,0.981,-21.55,26.77,0.998
+BON,10–12 July 2026,daily means,"solar, direct beam",3,184.73,-38.81,47.05,0.966,,,
+BON,10–12 July 2026,daily means,"solar, diffuse",3,104.09,6.19,18.96,0.902,,,
+BON,10–12 July 2026,daily means,longwave down,3,390.13,4.49,9.39,0.908,5.31,10.14,0.917
+BOS,ALL,all hours,"solar, total",147,314.65,67.77,144.04,0.904,75.54,149.7,0.902
+BOS,ALL,all hours,"solar, direct beam",147,212.34,66.32,162.88,0.856,,,
+BOS,ALL,all hours,"solar, diffuse",147,102.31,1.45,71.42,0.71,,,
+BOS,ALL,all hours,longwave down,288,286.0,-9.41,19.78,0.922,-15.09,23.55,0.916
+BOS,ALL,steady sunshine,"solar, total",27,704.59,8.48,13.3,1.0,20.14,25.88,0.999
+BOS,ALL,steady sunshine,"solar, direct beam",27,634.73,8.18,17.46,0.999,,,
+BOS,ALL,steady sunshine,"solar, diffuse",27,69.86,0.3,7.66,0.811,,,
+BOS,ALL,steady sunshine,longwave down,26,332.48,-7.73,13.43,0.932,-16.46,20.27,0.92
+BOS,ALL,daily means,"solar, total",12,160.61,34.58,49.42,0.945,38.55,52.15,0.946
+BOS,ALL,daily means,"solar, direct beam",12,108.38,33.85,54.57,0.921,,,
+BOS,ALL,daily means,"solar, diffuse",12,52.23,0.73,19.86,0.773,,,
+BOS,ALL,daily means,longwave down,12,286.0,-9.41,13.91,0.967,-15.09,18.23,0.968
+BOS,10–12 November 2025,all hours,"solar, total",33,159.99,149.67,213.83,0.652,154.27,218.48,0.646
+BOS,10–12 November 2025,all hours,"solar, direct beam",33,67.18,164.5,227.01,0.53,,,
+BOS,10–12 November 2025,all hours,"solar, diffuse",33,92.82,-14.83,91.02,0.226,,,
+BOS,10–12 November 2025,all hours,longwave down,72,281.72,-12.35,17.73,0.888,-16.27,20.56,0.891
+BOS,10–12 November 2025,daily means,"solar, total",3,73.34,68.59,79.17,0.582,70.7,80.49,0.608
+BOS,10–12 November 2025,daily means,"solar, direct beam",3,30.79,75.4,83.53,0.481,,,
+BOS,10–12 November 2025,daily means,"solar, diffuse",3,42.55,-6.81,27.4,-0.876,,,
+BOS,10–12 November 2025,daily means,longwave down,3,281.72,-12.35,14.98,0.995,-16.27,18.12,0.998
+BOS,10–12 January 2026,all hours,"solar, total",30,262.05,12.11,50.39,0.956,20.96,53.75,0.956
+BOS,10–12 January 2026,all hours,"solar, direct beam",30,162.38,-0.35,85.71,0.813,,,
+BOS,10–12 January 2026,all hours,"solar, diffuse",30,99.66,12.47,53.78,0.848,,,
+BOS,10–12 January 2026,all hours,longwave down,72,232.7,-10.19,14.04,0.922,-17.13,19.33,0.937
+BOS,10–12 January 2026,steady sunshine,"solar, total",1,204.43,-5.44,5.44,,-25.24,25.24,
+BOS,10–12 January 2026,steady sunshine,"solar, direct beam",1,165.72,-5.37,5.37,,,,
+BOS,10–12 January 2026,steady sunshine,"solar, diffuse",1,38.72,-0.08,0.08,,,,
+BOS,10–12 January 2026,steady sunshine,longwave down,1,224.31,-0.64,0.64,,-7.77,7.77,
+BOS,10–12 January 2026,daily means,"solar, total",3,109.21,5.03,15.48,0.305,8.71,16.03,0.354
+BOS,10–12 January 2026,daily means,"solar, direct beam",3,67.66,-0.15,24.44,0.684,,,
+BOS,10–12 January 2026,daily means,"solar, diffuse",3,41.55,5.17,12.97,0.855,,,
+BOS,10–12 January 2026,daily means,longwave down,3,232.7,-10.19,10.86,0.987,-17.13,17.43,0.988
+BOS,1–3 March 2026,all hours,"solar, total",36,248.86,70.01,129.28,0.878,81.19,142.64,0.865
+BOS,1–3 March 2026,all hours,"solar, direct beam",36,98.83,49.89,156.72,0.528,,,
+BOS,1–3 March 2026,all hours,"solar, diffuse",36,150.01,20.14,89.69,0.766,,,
+BOS,1–3 March 2026,all hours,longwave down,72,290.73,-5.11,28.04,0.316,-12.12,31.4,0.176
+BOS,1–3 March 2026,daily means,"solar, total",3,124.43,35.0,42.95,1.0,40.59,48.93,0.988
+BOS,1–3 March 2026,daily means,"solar, direct beam",3,49.41,24.95,50.49,-0.423,,,
+BOS,1–3 March 2026,daily means,"solar, diffuse",3,75.01,10.07,25.03,0.933,,,
+BOS,1–3 March 2026,daily means,longwave down,3,290.73,-5.1,18.1,-0.899,-12.12,21.73,-0.95
+BOS,10–12 July 2026,all hours,"solar, total",48,503.21,44.56,134.1,0.94,51.3,136.92,0.94
+BOS,10–12 July 2026,all hours,"solar, direct beam",48,428.5,52.81,151.03,0.918,,,
+BOS,10–12 July 2026,all hours,"solar, diffuse",48,74.71,-8.26,45.69,0.566,,,
+BOS,10–12 July 2026,all hours,longwave down,72,338.86,-9.99,16.35,0.779,-14.84,20.88,0.701
+BOS,10–12 July 2026,steady sunshine,"solar, total",26,723.83,9.02,13.51,1.0,21.89,25.91,0.999
+BOS,10–12 July 2026,steady sunshine,"solar, direct beam",26,652.77,8.7,17.76,0.999,,,
+BOS,10–12 July 2026,steady sunshine,"solar, diffuse",26,71.06,0.32,7.81,0.75,,,
+BOS,10–12 July 2026,steady sunshine,longwave down,25,336.81,-8.02,13.7,0.849,-16.81,20.61,0.82
+BOS,10–12 July 2026,daily means,"solar, total",3,335.47,29.7,37.67,0.899,34.2,41.81,0.842
+BOS,10–12 July 2026,daily means,"solar, direct beam",3,285.67,35.21,42.3,0.974,,,
+BOS,10–12 July 2026,daily means,"solar, diffuse",3,49.81,-5.51,5.65,0.99,,,
+BOS,10–12 July 2026,daily means,longwave down,3,338.86,-9.99,10.19,0.918,-14.84,15.01,0.872
+BUD,ALL,all hours,"solar, total",145,269.6,33.06,88.76,0.946,37.82,96.09,0.94
+BUD,ALL,all hours,"solar, direct beam",145,147.47,62.78,148.69,0.802,,,
+BUD,ALL,all hours,"solar, diffuse",145,122.14,-29.73,80.61,0.696,,,
+BUD,ALL,all hours,longwave down,288,299.86,-12.7,23.15,0.917,-16.67,25.24,0.921
+BUD,ALL,steady sunshine,"solar, total",13,444.62,-0.96,7.48,0.999,8.98,18.45,0.992
+BUD,ALL,steady sunshine,"solar, direct beam",13,350.76,-4.64,23.89,0.981,,,
+BUD,ALL,steady sunshine,"solar, diffuse",13,93.86,3.68,17.28,0.896,,,
+BUD,ALL,steady sunshine,longwave down,12,285.73,-5.78,6.63,0.997,-12.31,12.77,0.996
+BUD,ALL,daily means,"solar, total",12,135.74,16.64,26.71,0.981,19.06,29.16,0.981
+BUD,ALL,daily means,"solar, direct beam",12,74.25,31.61,49.59,0.938,,,
+BUD,ALL,daily means,"solar, diffuse",12,61.5,-14.97,28.64,0.767,,,
+BUD,ALL,daily means,longwave down,12,299.86,-12.7,14.66,0.987,-16.67,17.82,0.99
+BUD,10–12 November 2025,all hours,"solar, total",31,136.67,54.16,109.05,0.752,58.28,115.31,0.729
+BUD,10–12 November 2025,all hours,"solar, direct beam",31,53.24,67.4,115.69,0.507,,,
+BUD,10–12 November 2025,all hours,"solar, diffuse",31,83.43,-13.24,56.99,0.582,,,
+BUD,10–12 November 2025,all hours,longwave down,72,308.42,-18.98,30.38,0.479,-21.0,31.82,0.479
+BUD,10–12 November 2025,daily means,"solar, total",3,58.86,23.31,33.58,0.555,25.19,33.67,0.676
+BUD,10–12 November 2025,daily means,"solar, direct beam",3,22.92,29.02,34.06,0.312,,,
+BUD,10–12 November 2025,daily means,"solar, diffuse",3,35.94,-5.71,17.74,-1.0,,,
+BUD,10–12 November 2025,daily means,longwave down,3,308.42,-18.98,19.36,0.997,-21.0,21.2,1.0
+BUD,10–12 January 2026,all hours,"solar, total",30,142.66,11.69,38.99,0.95,13.22,39.54,0.95
+BUD,10–12 January 2026,all hours,"solar, direct beam",30,61.27,24.77,52.51,0.862,,,
+BUD,10–12 January 2026,all hours,"solar, diffuse",30,81.39,-13.08,36.17,0.869,,,
+BUD,10–12 January 2026,all hours,longwave down,72,244.23,-12.05,23.98,0.789,-17.86,26.18,0.828
+BUD,10–12 January 2026,steady sunshine,"solar, total",2,278.49,-5.63,5.72,,4.35,6.19,
+BUD,10–12 January 2026,steady sunshine,"solar, direct beam",2,225.64,-11.52,11.52,,,,
+BUD,10–12 January 2026,steady sunshine,"solar, diffuse",2,52.85,5.88,5.93,,,,
+BUD,10–12 January 2026,steady sunshine,longwave down,1,197.03,2.2,2.2,,-5.84,5.84,
+BUD,10–12 January 2026,daily means,"solar, total",3,59.44,4.87,11.79,0.905,5.51,11.68,0.913
+BUD,10–12 January 2026,daily means,"solar, direct beam",3,25.53,10.32,16.21,1.0,,,
+BUD,10–12 January 2026,daily means,"solar, diffuse",3,33.91,-5.45,11.32,1.0,,,
+BUD,10–12 January 2026,daily means,longwave down,3,244.23,-12.05,15.56,0.982,-17.86,19.44,0.997
+BUD,1–3 March 2026,all hours,"solar, total",36,278.81,1.84,28.89,0.989,3.19,31.38,0.988
+BUD,1–3 March 2026,all hours,"solar, direct beam",36,161.84,-6.13,26.81,0.989,,,
+BUD,1–3 March 2026,all hours,"solar, diffuse",36,116.97,7.97,27.26,0.975,,,
+BUD,1–3 March 2026,all hours,longwave down,72,286.79,-7.18,16.18,0.69,-10.83,17.42,0.724
+BUD,1–3 March 2026,steady sunshine,"solar, total",8,510.7,1.38,8.7,0.996,10.17,20.62,0.984
+BUD,1–3 March 2026,steady sunshine,"solar, direct beam",8,398.35,0.34,28.67,0.962,,,
+BUD,1–3 March 2026,steady sunshine,"solar, diffuse",8,112.35,1.04,20.96,0.838,,,
+BUD,1–3 March 2026,steady sunshine,longwave down,8,276.4,-7.4,7.57,0.993,-13.89,13.96,0.997
+BUD,1–3 March 2026,daily means,"solar, total",3,139.41,0.92,2.38,1.0,1.6,2.05,1.0
+BUD,1–3 March 2026,daily means,"solar, direct beam",3,80.92,-3.07,5.1,1.0,,,
+BUD,1–3 March 2026,daily means,"solar, diffuse",3,58.49,3.99,7.08,1.0,,,
+BUD,1–3 March 2026,daily means,longwave down,3,286.79,-7.18,8.58,0.941,-10.83,11.95,0.94
+BUD,10–12 July 2026,all hours,"solar, total",48,427.89,56.2,120.6,0.936,65.95,132.62,0.928
+BUD,10–12 July 2026,all hours,"solar, direct beam",48,251.42,135.24,236.38,0.689,,,
+BUD,10–12 July 2026,all hours,"solar, diffuse",48,176.47,-79.05,127.12,0.698,,,
+BUD,10–12 July 2026,all hours,longwave down,72,359.98,-12.58,19.59,0.652,-16.99,23.39,0.601
+BUD,10–12 July 2026,steady sunshine,"solar, total",3,379.15,-4.11,4.3,1.0,8.9,17.77,0.995
+BUD,10–12 July 2026,steady sunshine,"solar, direct beam",3,307.25,-13.36,13.88,1.0,,,
+BUD,10–12 July 2026,steady sunshine,"solar, diffuse",3,71.9,9.25,9.91,0.994,,,
+BUD,10–12 July 2026,steady sunshine,longwave down,3,340.18,-4.13,4.65,0.999,-10.26,11.04,0.997
+BUD,10–12 July 2026,daily means,"solar, total",3,285.27,37.46,39.76,0.971,43.96,46.12,0.972
+BUD,10–12 July 2026,daily means,"solar, direct beam",3,167.62,90.16,91.59,0.97,,,
+BUD,10–12 July 2026,daily means,"solar, diffuse",3,117.66,-52.71,52.81,0.973,,,
+BUD,10–12 July 2026,daily means,longwave down,3,359.98,-12.58,12.99,0.938,-16.99,17.33,0.948
+CAB,ALL,all hours,"solar, total",141,261.91,-2.96,57.7,0.974,1.62,58.87,0.973
+CAB,ALL,all hours,"solar, direct beam",141,170.52,-10.18,94.24,0.901,,,
+CAB,ALL,all hours,"solar, diffuse",141,91.38,7.23,52.03,0.838,,,
+CAB,ALL,all hours,longwave down,288,311.8,-2.24,23.93,0.789,-3.94,24.99,0.781
+CAB,ALL,steady sunshine,"solar, total",16,465.59,-8.0,10.65,0.999,-7.4,17.25,0.997
+CAB,ALL,steady sunshine,"solar, direct beam",16,374.69,-17.55,26.99,0.993,,,
+CAB,ALL,steady sunshine,"solar, diffuse",16,90.83,9.62,17.04,0.762,,,
+CAB,ALL,steady sunshine,longwave down,10,322.6,2.93,5.26,1.0,-1.23,7.34,0.997
+CAB,ALL,daily means,"solar, total",12,128.25,-1.47,13.51,0.994,0.77,12.49,0.995
+CAB,ALL,daily means,"solar, direct beam",12,83.48,-4.98,23.06,0.971,,,
+CAB,ALL,daily means,"solar, diffuse",12,44.76,3.52,12.05,0.977,,,
+CAB,ALL,daily means,longwave down,12,311.8,-2.24,11.68,0.943,-3.94,12.74,0.942
+CAB,10–12 November 2025,all hours,"solar, total",27,137.29,-9.56,48.63,0.88,-1.37,57.36,0.829
+CAB,10–12 November 2025,all hours,"solar, direct beam",27,44.24,-5.09,33.43,0.857,,,
+CAB,10–12 November 2025,all hours,"solar, diffuse",27,93.05,-4.47,34.23,0.799,,,
+CAB,10–12 November 2025,all hours,longwave down,72,315.8,2.03,27.84,0.2,-0.19,28.47,0.143
+CAB,10–12 November 2025,daily means,"solar, total",3,51.56,-3.66,8.29,0.832,-0.58,7.38,0.839
+CAB,10–12 November 2025,daily means,"solar, direct beam",3,16.59,-1.91,5.75,0.918,,,
+CAB,10–12 November 2025,daily means,"solar, diffuse",3,34.97,-1.75,2.67,0.617,,,
+CAB,10–12 November 2025,daily means,longwave down,3,315.8,2.03,9.13,0.749,-0.19,7.81,0.781
+CAB,10–12 January 2026,all hours,"solar, total",27,45.73,32.84,56.06,0.816,31.38,56.68,0.783
+CAB,10–12 January 2026,all hours,"solar, direct beam",27,0.19,25.95,43.06,0.341,,,
+CAB,10–12 January 2026,all hours,"solar, diffuse",27,45.55,6.89,20.54,0.848,,,
+CAB,10–12 January 2026,all hours,longwave down,72,292.33,-16.78,25.17,0.878,-19.76,26.9,0.887
+CAB,10–12 January 2026,daily means,"solar, total",3,17.15,12.31,14.92,0.973,11.77,14.66,0.955
+CAB,10–12 January 2026,daily means,"solar, direct beam",3,0.07,9.73,12.18,0.464,,,
+CAB,10–12 January 2026,daily means,"solar, diffuse",3,17.08,2.58,4.28,0.73,,,
+CAB,10–12 January 2026,daily means,longwave down,3,292.33,-16.78,18.15,0.99,-19.76,21.27,0.995
+CAB,1–3 March 2026,all hours,"solar, total",36,253.5,-5.78,32.34,0.984,-4.48,36.77,0.98
+CAB,1–3 March 2026,all hours,"solar, direct beam",36,173.94,-5.61,55.58,0.936,,,
+CAB,1–3 March 2026,all hours,"solar, diffuse",36,79.56,-0.16,31.53,0.883,,,
+CAB,1–3 March 2026,all hours,longwave down,72,290.51,5.3,27.41,0.377,3.93,28.92,0.318
+CAB,1–3 March 2026,steady sunshine,"solar, total",6,398.7,-0.78,3.13,1.0,-1.69,18.64,0.993
+CAB,1–3 March 2026,steady sunshine,"solar, direct beam",6,311.18,2.52,7.79,0.997,,,
+CAB,1–3 March 2026,steady sunshine,"solar, diffuse",6,87.52,-3.3,5.47,0.995,,,
+CAB,1–3 March 2026,steady sunshine,longwave down,5,291.95,-1.12,1.95,0.998,-7.37,8.39,0.96
+CAB,1–3 March 2026,daily means,"solar, total",3,126.75,-2.89,5.67,0.958,-2.24,6.62,0.892
+CAB,1–3 March 2026,daily means,"solar, direct beam",3,86.97,-2.81,10.95,0.969,,,
+CAB,1–3 March 2026,daily means,"solar, diffuse",3,39.78,-0.08,6.19,0.983,,,
+CAB,1–3 March 2026,daily means,longwave down,3,290.51,5.3,10.96,0.77,3.93,11.23,0.713
+CAB,10–12 July 2026,all hours,"solar, total",51,448.26,-16.42,74.5,0.968,-8.24,72.0,0.969
+CAB,10–12 July 2026,all hours,"solar, direct beam",51,325.13,-35.21,144.22,0.838,,,
+CAB,10–12 July 2026,all hours,"solar, diffuse",51,123.1,18.83,77.06,0.807,,,
+CAB,10–12 July 2026,all hours,longwave down,72,348.55,0.47,11.39,0.801,0.27,11.32,0.803
+CAB,10–12 July 2026,steady sunshine,"solar, total",10,505.72,-12.33,13.25,1.0,-10.83,16.36,0.999
+CAB,10–12 July 2026,steady sunshine,"solar, direct beam",10,412.8,-29.59,33.61,0.997,,,
+CAB,10–12 July 2026,steady sunshine,"solar, diffuse",10,92.82,17.37,21.13,0.782,,,
+CAB,10–12 July 2026,steady sunshine,longwave down,5,353.26,6.98,7.18,0.995,4.91,6.1,0.971
+CAB,10–12 July 2026,daily means,"solar, total",3,317.53,-11.64,20.18,0.998,-5.85,17.64,0.994
+CAB,10–12 July 2026,daily means,"solar, direct beam",3,230.3,-24.94,42.73,0.996,,,
+CAB,10–12 July 2026,daily means,"solar, diffuse",3,87.2,13.32,22.74,0.993,,,
+CAB,10–12 July 2026,daily means,longwave down,3,348.55,0.47,3.62,0.411,0.27,3.19,0.439
+CNR,ALL,all hours,"solar, total",96,224.06,24.24,81.04,0.914,29.61,88.56,0.9
+CNR,ALL,all hours,"solar, direct beam",96,120.07,5.68,104.9,0.744,,,
+CNR,ALL,all hours,"solar, diffuse",96,104.0,18.56,66.65,0.726,,,
+CNR,ALL,all hours,longwave down,216,298.99,-4.93,22.01,0.498,-8.01,23.65,0.449
+CNR,ALL,daily means,"solar, total",9,99.59,10.77,24.84,0.892,13.15,27.46,0.874
+CNR,ALL,daily means,"solar, direct beam",9,53.36,2.52,28.01,0.838,,,
+CNR,ALL,daily means,"solar, diffuse",9,46.23,8.24,19.15,0.756,,,
+CNR,ALL,daily means,longwave down,9,298.99,-4.93,10.46,0.884,-8.01,12.55,0.891
+CNR,10–12 November 2025,all hours,"solar, total",30,254.48,12.21,60.31,0.933,23.87,65.24,0.932
+CNR,10–12 November 2025,all hours,"solar, direct beam",30,140.98,21.1,115.54,0.632,,,
+CNR,10–12 November 2025,all hours,"solar, diffuse",30,113.5,-8.89,65.87,0.431,,,
+CNR,10–12 November 2025,all hours,longwave down,72,303.25,-7.62,19.86,0.198,-9.92,20.81,0.204
+CNR,10–12 November 2025,daily means,"solar, total",3,106.06,5.06,11.06,-0.164,9.92,13.78,-0.185
+CNR,10–12 November 2025,daily means,"solar, direct beam",3,58.74,8.79,24.38,-0.955,,,
+CNR,10–12 November 2025,daily means,"solar, diffuse",3,47.32,-3.73,13.46,-0.127,,,
+CNR,10–12 November 2025,daily means,longwave down,3,303.25,-7.62,10.16,0.23,-9.92,11.73,0.288
+CNR,10–12 January 2026,all hours,"solar, total",30,118.11,20.43,64.71,0.83,26.83,79.01,0.749
+CNR,10–12 January 2026,all hours,"solar, direct beam",30,38.0,17.11,50.68,0.853,,,
+CNR,10–12 January 2026,all hours,"solar, diffuse",30,80.11,3.31,46.03,0.737,,,
+CNR,10–12 January 2026,all hours,longwave down,72,303.69,-9.62,23.01,0.545,-11.84,24.6,0.507
+CNR,10–12 January 2026,daily means,"solar, total",3,49.21,8.51,16.25,0.865,11.18,19.2,0.794
+CNR,10–12 January 2026,daily means,"solar, direct beam",3,15.83,7.13,11.03,0.938,,,
+CNR,10–12 January 2026,daily means,"solar, diffuse",3,33.38,1.38,12.07,0.62,,,
+CNR,10–12 January 2026,daily means,longwave down,3,303.69,-9.62,9.75,0.993,-11.84,12.05,0.991
+CNR,1–3 March 2026,all hours,"solar, total",36,287.01,37.45,104.86,0.898,36.69,110.29,0.884
+CNR,1–3 March 2026,all hours,"solar, direct beam",36,171.03,-16.7,126.81,0.746,,,
+CNR,1–3 March 2026,all hours,"solar, diffuse",36,115.99,54.14,80.4,0.843,,,
+CNR,1–3 March 2026,all hours,longwave down,72,290.02,2.44,23.0,0.618,-2.26,25.3,0.502
+CNR,1–3 March 2026,daily means,"solar, total",3,143.51,18.72,38.27,0.928,18.35,41.28,0.783
+CNR,1–3 March 2026,daily means,"solar, direct beam",3,85.52,-8.35,40.47,0.87,,,
+CNR,1–3 March 2026,daily means,"solar, diffuse",3,57.99,27.07,27.8,0.94,,,
+CNR,1–3 March 2026,daily means,longwave down,3,290.02,2.44,11.41,0.997,-2.26,13.77,0.991
+DRA,ALL,all hours,"solar, total",143,437.67,-23.2,66.28,0.979,-16.86,61.1,0.982
+DRA,ALL,all hours,"solar, direct beam",142,347.87,-50.26,125.43,0.913,,,
+DRA,ALL,all hours,"solar, diffuse",143,87.5,27.82,78.14,0.793,,,
+DRA,ALL,all hours,longwave down,287,301.27,0.47,12.66,0.966,-4.84,13.94,0.96
+DRA,ALL,steady sunshine,"solar, total",56,616.54,-9.27,11.64,1.0,-6.36,21.62,0.996
+DRA,ALL,steady sunshine,"solar, direct beam",56,553.52,-16.85,21.75,0.998,,,
+DRA,ALL,steady sunshine,"solar, diffuse",56,63.02,7.58,11.51,0.867,,,
+DRA,ALL,steady sunshine,longwave down,51,300.77,-3.58,6.97,0.989,-12.15,13.66,0.987
+DRA,ALL,daily means,"solar, total",11,217.03,-12.28,22.04,0.986,-9.01,19.82,0.987
+DRA,ALL,daily means,"solar, direct beam",11,171.75,-26.06,45.5,0.921,,,
+DRA,ALL,daily means,"solar, diffuse",11,45.28,13.78,24.45,0.952,,,
+DRA,ALL,daily means,longwave down,11,303.06,1.63,8.29,0.989,-3.93,9.26,0.985
+DRA,10–12 November 2025,all hours,"solar, total",33,280.81,-22.74,75.73,0.935,-8.49,65.59,0.948
+DRA,10–12 November 2025,all hours,"solar, direct beam",33,164.97,-41.79,82.6,0.922,,,
+DRA,10–12 November 2025,all hours,"solar, diffuse",33,115.84,19.05,50.25,0.898,,,
+DRA,10–12 November 2025,all hours,longwave down,72,305.98,3.18,12.68,0.838,-1.75,13.26,0.807
+DRA,10–12 November 2025,steady sunshine,"solar, total",2,424.53,-6.62,6.66,,-25.85,35.92,
+DRA,10–12 November 2025,steady sunshine,"solar, direct beam",2,373.9,-4.81,5.38,,,,
+DRA,10–12 November 2025,steady sunshine,"solar, diffuse",2,50.63,-1.81,3.56,,,,
+DRA,10–12 November 2025,steady sunshine,longwave down,2,294.37,-7.22,7.29,,-14.07,14.26,
+DRA,10–12 November 2025,daily means,"solar, total",3,128.7,-10.42,13.2,0.977,-3.89,8.19,0.981
+DRA,10–12 November 2025,daily means,"solar, direct beam",3,75.61,-19.15,24.83,0.962,,,
+DRA,10–12 November 2025,daily means,"solar, diffuse",3,53.09,8.73,12.17,0.934,,,
+DRA,10–12 November 2025,daily means,longwave down,3,305.98,3.18,6.9,0.932,-1.75,6.69,0.919
+DRA,10–12 January 2026,all hours,"solar, total",30,350.59,-4.52,14.0,0.998,-3.6,16.34,0.996
+DRA,10–12 January 2026,all hours,"solar, direct beam",30,293.36,-2.32,29.77,0.986,,,
+DRA,10–12 January 2026,all hours,"solar, diffuse",30,57.23,-2.2,18.08,0.858,,,
+DRA,10–12 January 2026,all hours,longwave down,72,248.97,-4.53,6.12,0.951,-9.7,11.27,0.912
+DRA,10–12 January 2026,steady sunshine,"solar, total",14,458.86,-5.7,6.01,1.0,-6.02,15.93,0.992
+DRA,10–12 January 2026,steady sunshine,"solar, direct beam",14,406.51,-7.26,7.7,1.0,,,
+DRA,10–12 January 2026,steady sunshine,"solar, diffuse",14,52.36,1.56,2.78,0.944,,,
+DRA,10–12 January 2026,steady sunshine,longwave down,14,257.34,-5.12,5.76,0.974,-13.84,14.1,0.975
+DRA,10–12 January 2026,daily means,"solar, total",3,146.13,-1.93,1.98,1.0,-1.53,1.59,1.0
+DRA,10–12 January 2026,daily means,"solar, direct beam",3,122.23,-0.97,2.11,0.999,,,
+DRA,10–12 January 2026,daily means,"solar, diffuse",3,23.89,-0.97,1.73,0.998,,,
+DRA,10–12 January 2026,daily means,longwave down,3,248.97,-4.53,4.7,0.996,-9.7,9.96,0.999
+DRA,1–3 March 2026,all hours,"solar, total",35,464.0,-3.13,24.91,0.997,-1.09,30.74,0.995
+DRA,1–3 March 2026,all hours,"solar, direct beam",34,400.89,-15.76,49.82,0.986,,,
+DRA,1–3 March 2026,all hours,"solar, diffuse",35,55.26,16.72,40.71,0.492,,,
+DRA,1–3 March 2026,all hours,longwave down,71,294.99,-1.96,15.83,0.745,-4.48,16.84,0.716
+DRA,1–3 March 2026,steady sunshine,"solar, total",21,653.48,-10.35,13.17,0.999,-6.26,28.25,0.984
+DRA,1–3 March 2026,steady sunshine,"solar, direct beam",21,590.36,-18.24,21.55,0.997,,,
+DRA,1–3 March 2026,steady sunshine,"solar, diffuse",21,63.12,7.89,9.14,0.841,,,
+DRA,1–3 March 2026,steady sunshine,longwave down,19,292.33,-3.08,9.58,0.891,-8.59,12.17,0.894
+DRA,1–3 March 2026,daily means,"solar, total",2,227.99,-0.6,4.38,,-0.01,4.13,
+DRA,1–3 March 2026,daily means,"solar, direct beam",2,199.47,-5.81,7.14,,,,
+DRA,1–3 March 2026,daily means,"solar, diffuse",2,28.52,5.22,5.22,,,,
+DRA,1–3 March 2026,daily means,longwave down,2,301.83,3.26,10.31,,0.71,9.32,
+DRA,10–12 July 2026,all hours,"solar, total",45,590.26,-51.59,95.62,0.975,-44.09,88.29,0.977
+DRA,10–12 July 2026,all hours,"solar, direct beam",45,478.28,-114.51,205.36,0.855,,,
+DRA,10–12 July 2026,all hours,"solar, diffuse",45,111.98,62.92,126.66,0.744,,,
+DRA,10–12 July 2026,all hours,longwave down,72,355.07,5.16,13.92,0.91,-3.44,13.85,0.901
+DRA,10–12 July 2026,steady sunshine,"solar, total",19,712.11,-10.99,13.28,1.0,-4.65,13.12,0.999
+DRA,10–12 July 2026,steady sunshine,"solar, direct beam",19,640.05,-23.65,28.88,0.998,,,
+DRA,10–12 July 2026,steady sunshine,"solar, diffuse",19,72.06,12.65,17.06,0.88,,,
+DRA,10–12 July 2026,steady sunshine,longwave down,16,349.61,-2.36,3.21,0.987,-14.66,14.82,0.988
+DRA,10–12 July 2026,daily means,"solar, total",3,368.95,-32.28,39.87,0.994,-27.59,36.88,0.978
+DRA,10–12 July 2026,daily means,"solar, direct beam",3,298.93,-71.57,83.27,0.989,,,
+DRA,10–12 July 2026,daily means,"solar, diffuse",3,70.02,39.29,44.97,0.957,,,
+DRA,10–12 July 2026,daily means,longwave down,3,355.07,5.16,10.55,0.997,-3.44,10.6,0.999
+FPE,ALL,all hours,"solar, total",141,323.17,-3.42,55.11,0.98,2.7,61.51,0.975
+FPE,ALL,all hours,"solar, direct beam",141,239.0,-4.92,67.34,0.968,,,
+FPE,ALL,all hours,"solar, diffuse",141,84.19,1.48,40.94,0.759,,,
+FPE,ALL,all hours,longwave down,288,282.24,-1.58,15.57,0.961,-3.22,16.41,0.959
+FPE,ALL,steady sunshine,"solar, total",44,624.03,-10.76,13.17,0.999,-3.98,17.33,0.998
+FPE,ALL,steady sunshine,"solar, direct beam",44,546.93,-14.6,18.24,0.999,,,
+FPE,ALL,steady sunshine,"solar, diffuse",44,77.14,3.8,8.34,0.833,,,
+FPE,ALL,steady sunshine,longwave down,42,344.89,-0.69,5.68,0.998,-4.1,6.54,0.997
+FPE,ALL,daily means,"solar, total",12,158.29,-1.75,16.52,0.99,1.26,17.12,0.99
+FPE,ALL,daily means,"solar, direct beam",12,117.01,-2.41,16.75,0.99,,,
+FPE,ALL,daily means,"solar, diffuse",12,41.29,0.65,10.36,0.715,,,
+FPE,ALL,daily means,longwave down,12,282.24,-1.58,6.17,0.994,-3.22,7.79,0.992
+FPE,10–12 November 2025,all hours,"solar, total",30,156.27,33.83,64.25,0.907,42.21,81.66,0.85
+FPE,10–12 November 2025,all hours,"solar, direct beam",30,74.98,29.05,77.75,0.786,,,
+FPE,10–12 November 2025,all hours,"solar, diffuse",30,81.29,4.78,56.34,0.576,,,
+FPE,10–12 November 2025,all hours,longwave down,72,265.06,-2.13,19.18,0.737,-2.85,19.1,0.742
+FPE,10–12 November 2025,steady sunshine,"solar, total",1,279.19,0.85,0.85,,-22.94,22.94,
+FPE,10–12 November 2025,steady sunshine,"solar, direct beam",1,225.94,-4.93,4.93,,,,
+FPE,10–12 November 2025,steady sunshine,"solar, diffuse",1,53.25,5.78,5.78,,,,
+FPE,10–12 November 2025,daily means,"solar, total",3,65.17,14.04,17.04,1.0,17.53,20.99,0.995
+FPE,10–12 November 2025,daily means,"solar, direct beam",3,31.24,12.11,12.94,0.998,,,
+FPE,10–12 November 2025,daily means,"solar, diffuse",3,33.93,1.93,14.04,-0.238,,,
+FPE,10–12 November 2025,daily means,longwave down,3,265.06,-2.13,5.04,0.984,-2.85,5.33,0.995
+FPE,10–12 January 2026,all hours,"solar, total",27,144.73,-31.43,78.49,0.69,-29.86,77.98,0.688
+FPE,10–12 January 2026,all hours,"solar, direct beam",27,30.2,-7.03,70.29,-0.189,,,
+FPE,10–12 January 2026,all hours,"solar, diffuse",27,114.53,-24.4,43.02,0.852,,,
+FPE,10–12 January 2026,all hours,longwave down,72,266.88,0.02,17.05,0.452,-2.43,18.53,0.357
+FPE,10–12 January 2026,daily means,"solar, total",3,54.42,-11.93,23.68,-0.999,-11.3,22.44,-1.0
+FPE,10–12 January 2026,daily means,"solar, direct beam",3,11.32,-2.64,18.91,-0.995,,,
+FPE,10–12 January 2026,daily means,"solar, diffuse",3,43.1,-9.29,10.16,-0.138,,,
+FPE,10–12 January 2026,daily means,longwave down,3,266.88,0.02,7.45,0.464,-2.43,9.66,0.178
+FPE,1–3 March 2026,all hours,"solar, total",36,338.21,-18.08,25.57,0.997,-13.18,30.36,0.992
+FPE,1–3 March 2026,all hours,"solar, direct beam",36,251.8,-34.27,66.79,0.953,,,
+FPE,1–3 March 2026,all hours,"solar, diffuse",36,86.45,16.16,47.23,0.886,,,
+FPE,1–3 March 2026,all hours,longwave down,72,229.15,-1.63,13.29,0.771,-6.93,14.82,0.785
+FPE,1–3 March 2026,steady sunshine,"solar, total",10,461.32,-22.42,22.87,1.0,-15.17,29.17,0.983
+FPE,1–3 March 2026,steady sunshine,"solar, direct beam",10,376.66,-24.33,24.91,0.999,,,
+FPE,1–3 March 2026,steady sunshine,"solar, diffuse",10,84.78,1.79,6.01,0.916,,,
+FPE,1–3 March 2026,steady sunshine,longwave down,9,213.29,5.35,5.65,0.994,-3.52,3.66,0.995
+FPE,1–3 March 2026,daily means,"solar, total",3,169.16,-9.09,9.11,0.997,-6.64,7.22,0.987
+FPE,1–3 March 2026,daily means,"solar, direct beam",3,125.9,-17.14,18.4,0.998,,,
+FPE,1–3 March 2026,daily means,"solar, diffuse",3,43.28,8.03,10.58,0.99,,,
+FPE,1–3 March 2026,daily means,longwave down,3,229.15,-1.63,5.57,0.958,-6.93,9.56,0.955
+FPE,10–12 July 2026,all hours,"solar, total",48,516.58,0.03,48.85,0.988,8.25,53.23,0.986
+FPE,10–12 July 2026,all hours,"solar, direct beam",48,449.36,-2.95,58.46,0.981,,,
+FPE,10–12 July 2026,all hours,"solar, diffuse",48,67.23,2.98,15.0,0.872,,,
+FPE,10–12 July 2026,all hours,longwave down,72,367.86,-2.56,11.61,0.849,-0.67,12.22,0.817
+FPE,10–12 July 2026,steady sunshine,"solar, total",33,683.79,-7.58,8.53,1.0,-0.02,11.26,0.999
+FPE,10–12 July 2026,steady sunshine,"solar, direct beam",33,608.25,-11.94,15.97,0.999,,,
+FPE,10–12 July 2026,steady sunshine,"solar, diffuse",33,75.55,4.35,8.99,0.786,,,
+FPE,10–12 July 2026,steady sunshine,longwave down,33,380.79,-2.34,5.69,0.972,-4.26,7.13,0.957
+FPE,10–12 July 2026,daily means,"solar, total",3,344.43,-0.02,12.54,-0.301,5.46,13.26,-0.331
+FPE,10–12 July 2026,daily means,"solar, direct beam",3,299.57,-1.97,16.09,-0.441,,,
+FPE,10–12 July 2026,daily means,"solar, diffuse",3,44.86,1.95,4.18,0.001,,,
+FPE,10–12 July 2026,daily means,longwave down,3,367.86,-2.56,6.33,0.729,-0.67,5.42,0.773
+GCR,ALL,all hours,"solar, total",145,369.4,-8.4,94.58,0.931,1.29,99.71,0.924
+GCR,ALL,all hours,"solar, direct beam",143,237.09,8.98,128.15,0.826,,,
+GCR,ALL,all hours,"solar, diffuse",145,134.31,-17.43,69.23,0.808,,,
+GCR,ALL,all hours,longwave down,288,322.49,-3.24,15.88,0.978,-5.03,18.05,0.976
+GCR,ALL,steady sunshine,"solar, total",8,417.84,-1.3,6.61,0.999,17.63,40.6,0.969
+GCR,ALL,steady sunshine,"solar, direct beam",8,353.54,-6.2,14.66,0.995,,,
+GCR,ALL,steady sunshine,"solar, diffuse",8,64.31,4.91,9.63,0.992,,,
+GCR,ALL,steady sunshine,longwave down,7,258.7,-7.87,8.07,0.999,-14.35,14.56,0.999
+GCR,ALL,daily means,"solar, total",12,186.03,-4.28,26.94,0.927,0.61,24.24,0.939
+GCR,ALL,daily means,"solar, direct beam",11,116.52,5.02,29.36,0.895,,,
+GCR,ALL,daily means,"solar, diffuse",12,67.67,-8.82,17.03,0.934,,,
+GCR,ALL,daily means,longwave down,12,322.49,-3.24,8.82,0.994,-5.03,11.3,0.993
+GCR,10–12 November 2025,all hours,"solar, total",33,364.52,10.59,21.1,0.998,16.89,41.11,0.987
+GCR,10–12 November 2025,all hours,"solar, direct beam",33,300.02,20.5,41.44,0.987,,,
+GCR,10–12 November 2025,all hours,"solar, diffuse",33,64.5,-9.92,20.99,0.825,,,
+GCR,10–12 November 2025,all hours,longwave down,72,254.31,-6.4,8.33,0.988,-11.64,12.88,0.987
+GCR,10–12 November 2025,steady sunshine,"solar, total",4,354.52,4.61,4.96,1.0,53.64,54.12,1.0
+GCR,10–12 November 2025,steady sunshine,"solar, direct beam",4,296.93,2.77,3.68,1.0,,,
+GCR,10–12 November 2025,steady sunshine,"solar, diffuse",4,57.6,1.84,2.0,0.998,,,
+GCR,10–12 November 2025,steady sunshine,longwave down,4,274.93,-6.48,6.5,1.0,-12.53,12.65,1.0
+GCR,10–12 November 2025,daily means,"solar, total",3,167.12,4.8,5.5,0.954,7.74,8.05,0.96
+GCR,10–12 November 2025,daily means,"solar, direct beam",3,137.51,9.4,10.99,0.9,,,
+GCR,10–12 November 2025,daily means,"solar, diffuse",3,29.61,-4.6,5.62,-0.038,,,
+GCR,10–12 November 2025,daily means,longwave down,3,254.31,-6.4,7.23,0.994,-11.64,11.92,0.996
+GCR,10–12 January 2026,all hours,"solar, total",31,274.13,27.37,67.22,0.958,28.73,78.48,0.939
+GCR,10–12 January 2026,all hours,"solar, direct beam",29,210.97,26.43,58.27,0.971,,,
+GCR,10–12 January 2026,all hours,"solar, diffuse",31,70.82,1.85,49.48,0.539,,,
+GCR,10–12 January 2026,all hours,longwave down,72,279.9,-10.39,16.61,0.986,-14.19,19.54,0.984
+GCR,10–12 January 2026,steady sunshine,"solar, total",3,489.45,-5.6,5.96,1.0,-18.49,19.51,1.0
+GCR,10–12 January 2026,steady sunshine,"solar, direct beam",3,434.53,-7.34,7.47,1.0,,,
+GCR,10–12 January 2026,steady sunshine,"solar, diffuse",3,54.92,1.74,2.25,0.999,,,
+GCR,10–12 January 2026,steady sunshine,longwave down,3,237.07,-9.73,9.78,0.988,-16.76,16.77,1.0
+GCR,10–12 January 2026,daily means,"solar, total",3,118.13,11.69,20.24,1.0,12.27,21.01,1.0
+GCR,10–12 January 2026,daily means,"solar, direct beam",2,61.98,16.79,20.14,,,,
+GCR,10–12 January 2026,daily means,"solar, diffuse",3,30.59,0.7,4.97,0.96,,,
+GCR,10–12 January 2026,daily means,longwave down,3,279.9,-10.39,13.58,1.0,-14.19,16.37,1.0
+GCR,1–3 March 2026,all hours,"solar, total",36,344.07,-13.31,128.42,0.841,-11.64,137.71,0.818
+GCR,1–3 March 2026,all hours,"solar, direct beam",36,147.98,7.81,158.01,0.555,,,
+GCR,1–3 March 2026,all hours,"solar, diffuse",36,196.09,-21.11,60.04,0.892,,,
+GCR,1–3 March 2026,all hours,longwave down,72,338.92,1.68,24.16,0.492,0.07,24.96,0.425
+GCR,1–3 March 2026,daily means,"solar, total",3,172.06,-6.68,39.79,0.181,-5.85,41.3,0.136
+GCR,1–3 March 2026,daily means,"solar, direct beam",3,73.99,3.9,43.28,0.828,,,
+GCR,1–3 March 2026,daily means,"solar, diffuse",3,98.07,-10.58,17.07,0.816,,,
+GCR,1–3 March 2026,daily means,longwave down,3,338.92,1.68,7.96,0.8,0.07,6.85,0.92
+GCR,10–12 July 2026,all hours,"solar, total",45,458.89,-43.05,110.42,0.945,-18.71,106.69,0.941
+GCR,10–12 July 2026,all hours,"solar, direct beam",45,279.07,-9.77,169.61,0.761,,,
+GCR,10–12 July 2026,all hours,"solar, diffuse",45,179.82,-33.28,102.72,0.637,,,
+GCR,10–12 July 2026,all hours,longwave down,72,416.82,2.14,8.94,0.793,5.65,11.48,0.702
+GCR,10–12 July 2026,steady sunshine,"solar, total",1,456.32,-12.04,12.04,,-18.07,18.07,
+GCR,10–12 July 2026,steady sunshine,"solar, direct beam",1,337.0,-38.7,38.7,,,,
+GCR,10–12 July 2026,steady sunshine,"solar, diffuse",1,119.32,26.66,26.66,,,,
+GCR,10–12 July 2026,daily means,"solar, total",3,286.82,-26.92,29.66,0.991,-11.7,11.78,1.0
+GCR,10–12 July 2026,daily means,"solar, direct beam",3,174.42,-6.1,29.95,0.911,,,
+GCR,10–12 July 2026,daily means,"solar, diffuse",3,112.4,-20.82,28.49,0.601,,,
+GCR,10–12 July 2026,daily means,longwave down,3,416.82,2.14,3.28,0.681,5.65,7.33,-0.653
+INO,ALL,all hours,"solar, total",30,60.57,49.06,81.53,0.759,48.82,87.56,0.679
+INO,ALL,all hours,"solar, direct beam",30,0.04,36.66,76.16,-0.069,,,
+INO,ALL,all hours,"solar, diffuse",30,60.53,12.39,26.3,0.907,,,
+INO,ALL,all hours,longwave down,72,358.01,-26.78,33.06,0.702,-28.7,34.49,0.704
+INO,ALL,daily means,"solar, total",3,25.24,20.44,25.75,0.929,20.34,26.38,0.925
+INO,ALL,daily means,"solar, direct beam",3,0.02,15.28,21.28,0.974,,,
+INO,ALL,daily means,"solar, diffuse",3,25.22,5.16,6.07,0.954,,,
+INO,ALL,daily means,longwave down,3,358.01,-26.78,28.81,0.994,-28.7,30.57,0.998
+INO,10–12 November 2025,all hours,"solar, total",30,60.57,49.06,81.53,0.759,48.82,87.56,0.679
+INO,10–12 November 2025,all hours,"solar, direct beam",30,0.04,36.66,76.16,-0.069,,,
+INO,10–12 November 2025,all hours,"solar, diffuse",30,60.53,12.39,26.3,0.907,,,
+INO,10–12 November 2025,all hours,longwave down,72,358.01,-26.78,33.06,0.702,-28.7,34.49,0.704
+INO,10–12 November 2025,daily means,"solar, total",3,25.24,20.44,25.75,0.929,20.34,26.38,0.925
+INO,10–12 November 2025,daily means,"solar, direct beam",3,0.02,15.28,21.28,0.974,,,
+INO,10–12 November 2025,daily means,"solar, diffuse",3,25.22,5.16,6.07,0.954,,,
+INO,10–12 November 2025,daily means,longwave down,3,358.01,-26.78,28.81,0.994,-28.7,30.57,0.998
+LMP,ALL,all hours,"solar, total",147,352.71,42.03,108.32,0.936,49.42,113.64,0.934
+LMP,ALL,all hours,"solar, direct beam",147,228.81,50.1,117.8,0.903,,,
+LMP,ALL,all hours,"solar, diffuse",147,123.91,-8.08,75.05,0.666,,,
+LMP,ALL,all hours,longwave down,288,334.84,-7.46,15.57,0.895,-11.21,17.48,0.905
+LMP,ALL,steady sunshine,"solar, total",23,639.96,3.46,12.87,0.999,14.5,29.5,0.996
+LMP,ALL,steady sunshine,"solar, direct beam",23,525.95,5.09,38.37,0.987,,,
+LMP,ALL,steady sunshine,"solar, diffuse",23,114.02,-1.63,26.79,0.882,,,
+LMP,ALL,steady sunshine,longwave down,19,367.89,-4.87,6.17,0.984,-6.69,7.51,0.986
+LMP,ALL,daily means,"solar, total",12,180.05,21.43,31.72,0.978,25.25,33.52,0.979
+LMP,ALL,daily means,"solar, direct beam",12,116.79,25.57,36.24,0.965,,,
+LMP,ALL,daily means,"solar, diffuse",12,63.26,-4.14,25.03,0.675,,,
+LMP,ALL,daily means,longwave down,12,334.84,-7.46,9.37,0.987,-11.21,12.97,0.987
+LMP,10–12 November 2025,all hours,"solar, total",33,286.75,58.74,134.75,0.818,66.34,145.86,0.795
+LMP,10–12 November 2025,all hours,"solar, direct beam",33,201.54,83.02,158.14,0.709,,,
+LMP,10–12 November 2025,all hours,"solar, diffuse",33,85.21,-24.28,32.41,0.923,,,
+LMP,10–12 November 2025,all hours,longwave down,72,335.02,-5.46,11.41,0.677,-8.45,13.08,0.68
+LMP,10–12 November 2025,steady sunshine,"solar, total",4,380.09,-6.4,6.72,1.0,5.12,40.83,0.944
+LMP,10–12 November 2025,steady sunshine,"solar, direct beam",4,317.0,-3.76,4.43,1.0,,,
+LMP,10–12 November 2025,steady sunshine,"solar, diffuse",4,63.09,-2.65,4.59,0.962,,,
+LMP,10–12 November 2025,steady sunshine,longwave down,3,322.54,-1.16,2.0,-0.376,-5.05,5.33,-0.416
+LMP,10–12 November 2025,daily means,"solar, total",3,131.48,26.87,34.94,-0.461,30.52,37.77,-0.472
+LMP,10–12 November 2025,daily means,"solar, direct beam",3,92.37,38.05,44.35,-0.18,,,
+LMP,10–12 November 2025,daily means,"solar, diffuse",3,39.11,-11.18,11.43,0.967,,,
+LMP,10–12 November 2025,daily means,longwave down,3,335.02,-5.46,5.77,1.0,-8.45,8.51,1.0
+LMP,10–12 January 2026,all hours,"solar, total",33,236.21,51.34,89.37,0.929,52.73,90.45,0.928
+LMP,10–12 January 2026,all hours,"solar, direct beam",33,116.87,102.29,149.97,0.745,,,
+LMP,10–12 January 2026,all hours,"solar, diffuse",33,119.34,-50.95,73.61,0.851,,,
+LMP,10–12 January 2026,all hours,longwave down,72,308.89,-15.93,22.44,0.421,-20.01,25.27,0.462
+LMP,10–12 January 2026,daily means,"solar, total",3,108.26,23.53,24.67,-0.05,24.17,25.47,0.004
+LMP,10–12 January 2026,daily means,"solar, direct beam",3,53.56,46.88,47.59,1.0,,,
+LMP,10–12 January 2026,daily means,"solar, diffuse",3,54.7,-23.35,23.4,0.958,,,
+LMP,10–12 January 2026,daily means,longwave down,3,308.89,-15.93,16.02,0.946,-20.01,20.08,0.958
+LMP,1–3 March 2026,all hours,"solar, total",36,288.06,65.74,153.44,0.837,74.33,157.98,0.837
+LMP,1–3 March 2026,all hours,"solar, direct beam",36,115.97,27.96,97.33,0.834,,,
+LMP,1–3 March 2026,all hours,"solar, diffuse",36,172.09,37.78,123.58,0.558,,,
+LMP,1–3 March 2026,all hours,longwave down,72,321.04,-5.29,17.58,0.576,-11.84,19.43,0.626
+LMP,1–3 March 2026,daily means,"solar, total",3,144.04,32.86,46.38,0.981,37.15,47.92,0.989
+LMP,1–3 March 2026,daily means,"solar, direct beam",3,57.98,13.98,23.11,0.901,,,
+LMP,1–3 March 2026,daily means,"solar, diffuse",3,86.06,18.88,39.68,-0.993,,,
+LMP,1–3 March 2026,daily means,longwave down,3,321.04,-5.29,6.92,0.959,-11.84,13.2,0.93
+LMP,10–12 July 2026,all hours,"solar, total",45,538.25,3.97,17.97,0.999,14.66,24.86,0.999
+LMP,10–12 July 2026,all hours,"solar, direct beam",45,421.16,5.41,54.0,0.983,,,
+LMP,10–12 July 2026,all hours,"solar, diffuse",45,117.09,-1.44,37.92,0.854,,,
+LMP,10–12 July 2026,all hours,longwave down,72,374.41,-3.15,5.16,0.736,-4.56,5.95,0.755
+LMP,10–12 July 2026,steady sunshine,"solar, total",19,694.67,5.53,13.82,0.999,16.47,26.51,0.997
+LMP,10–12 July 2026,steady sunshine,"solar, direct beam",19,569.94,6.95,42.17,0.983,,,
+LMP,10–12 July 2026,steady sunshine,"solar, diffuse",19,124.74,-1.42,29.4,0.862,,,
+LMP,10–12 July 2026,steady sunshine,longwave down,16,376.39,-5.57,6.67,0.683,-7.0,7.86,0.679
+LMP,10–12 July 2026,daily means,"solar, total",3,336.42,2.47,6.67,0.946,9.15,11.13,0.94
+LMP,10–12 July 2026,daily means,"solar, direct beam",3,263.22,3.38,22.08,0.986,,,
+LMP,10–12 July 2026,daily means,"solar, diffuse",3,73.19,-0.91,15.95,0.996,,,
+LMP,10–12 July 2026,daily means,longwave down,3,374.41,-3.15,3.65,0.932,-4.56,4.84,0.948
+PAL,ALL,all hours,"solar, total",143,280.79,-26.98,117.17,0.911,-22.34,112.82,0.916
+PAL,ALL,all hours,"solar, direct beam",143,193.28,-74.21,219.23,0.583,,,
+PAL,ALL,all hours,"solar, diffuse",143,87.51,47.23,118.58,0.469,,,
+PAL,ALL,all hours,longwave down,287,319.39,0.63,22.81,0.851,-1.43,22.92,0.849
+PAL,ALL,steady sunshine,"solar, total",29,631.37,-7.32,9.49,1.0,0.53,24.37,0.998
+PAL,ALL,steady sunshine,"solar, direct beam",29,549.15,-22.76,25.5,0.998,,,
+PAL,ALL,steady sunshine,"solar, diffuse",29,82.21,15.44,17.76,0.843,,,
+PAL,ALL,steady sunshine,longwave down,4,291.74,4.51,4.63,0.739,-0.48,1.48,0.528
+PAL,ALL,daily means,"solar, total",11,147.63,-15.69,56.45,0.915,-13.53,52.51,0.927
+PAL,ALL,daily means,"solar, direct beam",11,103.96,-40.77,105.58,0.528,,,
+PAL,ALL,daily means,"solar, diffuse",11,43.67,25.09,52.97,0.562,,,
+PAL,ALL,daily means,longwave down,11,320.9,0.28,11.84,0.969,-2.13,11.67,0.971
+PAL,10–12 November 2025,all hours,"solar, total",29,109.42,28.71,74.4,0.743,34.49,76.91,0.756
+PAL,10–12 November 2025,all hours,"solar, direct beam",29,19.68,22.75,65.57,0.298,,,
+PAL,10–12 November 2025,all hours,"solar, diffuse",29,89.74,5.96,30.8,0.891,,,
+PAL,10–12 November 2025,all hours,longwave down,71,318.32,-4.88,22.86,0.552,-4.73,24.39,0.463
+PAL,10–12 November 2025,daily means,"solar, total",2,41.53,11.5,17.98,,13.03,18.5,
+PAL,10–12 November 2025,daily means,"solar, direct beam",2,7.87,10.56,18.38,,,,
+PAL,10–12 November 2025,daily means,"solar, diffuse",2,33.66,0.94,1.54,,,,
+PAL,10–12 November 2025,daily means,longwave down,2,326.11,-9.4,9.4,,-10.18,10.27,
+PAL,10–12 January 2026,all hours,"solar, total",30,85.77,21.09,46.17,0.892,20.03,45.94,0.887
+PAL,10–12 January 2026,all hours,"solar, direct beam",30,12.47,27.48,56.96,0.372,,,
+PAL,10–12 January 2026,all hours,"solar, diffuse",30,73.3,-6.39,23.61,0.921,,,
+PAL,10–12 January 2026,all hours,longwave down,72,300.95,-9.7,23.4,0.81,-13.01,26.63,0.769
+PAL,10–12 January 2026,daily means,"solar, total",3,35.74,8.79,11.95,0.827,8.35,12.45,0.775
+PAL,10–12 January 2026,daily means,"solar, direct beam",3,5.2,11.45,14.71,0.471,,,
+PAL,10–12 January 2026,daily means,"solar, diffuse",3,30.54,-2.66,6.21,0.826,,,
+PAL,10–12 January 2026,daily means,longwave down,3,300.95,-9.7,11.34,0.984,-13.01,14.04,0.99
+PAL,1–3 March 2026,all hours,"solar, total",36,284.48,13.17,61.52,0.955,12.29,67.51,0.945
+PAL,1–3 March 2026,all hours,"solar, direct beam",36,187.49,14.56,94.66,0.86,,,
+PAL,1–3 March 2026,all hours,"solar, diffuse",36,97.0,-1.4,47.85,0.765,,,
+PAL,1–3 March 2026,all hours,longwave down,72,290.31,1.41,23.52,-0.078,-0.92,21.94,-0.016
+PAL,1–3 March 2026,steady sunshine,"solar, total",8,491.39,-6.86,7.73,0.999,-20.68,23.44,0.998
+PAL,1–3 March 2026,steady sunshine,"solar, direct beam",8,423.97,-19.51,19.91,0.999,,,
+PAL,1–3 March 2026,steady sunshine,"solar, diffuse",8,67.42,12.65,12.81,0.981,,,
+PAL,1–3 March 2026,steady sunshine,longwave down,4,291.74,4.51,4.63,0.739,-0.48,1.48,0.528
+PAL,1–3 March 2026,daily means,"solar, total",3,142.24,6.58,16.36,0.977,6.15,16.83,0.987
+PAL,1–3 March 2026,daily means,"solar, direct beam",3,93.74,7.28,23.53,0.985,,,
+PAL,1–3 March 2026,daily means,"solar, diffuse",3,48.5,-0.7,8.08,0.977,,,
+PAL,1–3 March 2026,daily means,longwave down,3,290.31,1.41,1.98,0.107,-0.92,2.61,-0.896
+PAL,10–12 July 2026,all hours,"solar, total",48,503.44,-120.78,182.71,0.892,-109.14,172.07,0.899
+PAL,10–12 July 2026,all hours,"solar, direct beam",48,415.52,-262.92,363.1,0.478,,,
+PAL,10–12 July 2026,all hours,"solar, diffuse",48,87.92,142.13,198.12,0.472,,,
+PAL,10–12 July 2026,all hours,longwave down,72,367.98,15.6,21.41,0.744,12.9,17.79,0.789
+PAL,10–12 July 2026,steady sunshine,"solar, total",21,684.69,-7.5,10.08,1.0,8.61,24.71,0.997
+PAL,10–12 July 2026,steady sunshine,"solar, direct beam",21,596.84,-24.0,27.33,0.998,,,
+PAL,10–12 July 2026,steady sunshine,"solar, diffuse",21,87.85,16.5,19.32,0.708,,,
+PAL,10–12 July 2026,daily means,"solar, total",3,335.65,-80.55,105.17,-0.819,-72.79,97.17,-0.817
+PAL,10–12 July 2026,daily means,"solar, direct beam",3,277.02,-175.28,199.69,-0.916,,,
+PAL,10–12 July 2026,daily means,"solar, diffuse",3,58.64,94.73,100.9,-0.97,,,
+PAL,10–12 July 2026,daily means,longwave down,3,367.98,15.6,17.97,0.013,12.9,15.01,0.121
+PAY,ALL,all hours,"solar, total",30,207.62,-5.27,39.02,0.957,2.07,49.24,0.933
+PAY,ALL,all hours,"solar, direct beam",30,94.0,0.22,80.51,0.632,,,
+PAY,ALL,all hours,"solar, diffuse",30,113.63,-5.5,49.25,0.743,,,
+PAY,ALL,all hours,longwave down,72,286.99,1.36,17.81,0.668,-0.05,18.94,0.624
+PAY,ALL,daily means,"solar, total",3,86.54,-2.23,7.16,0.927,0.9,7.71,0.913
+PAY,ALL,daily means,"solar, direct beam",3,39.17,0.09,20.05,0.398,,,
+PAY,ALL,daily means,"solar, diffuse",3,47.38,-2.32,13.51,-0.61,,,
+PAY,ALL,daily means,longwave down,3,286.99,1.36,6.57,0.948,-0.05,7.33,0.93
+PAY,10–12 November 2025,all hours,"solar, total",30,207.62,-5.27,39.02,0.957,2.07,49.24,0.933
+PAY,10–12 November 2025,all hours,"solar, direct beam",30,94.0,0.22,80.51,0.632,,,
+PAY,10–12 November 2025,all hours,"solar, diffuse",30,113.63,-5.5,49.25,0.743,,,
+PAY,10–12 November 2025,all hours,longwave down,72,286.99,1.36,17.81,0.668,-0.05,18.94,0.624
+PAY,10–12 November 2025,daily means,"solar, total",3,86.54,-2.23,7.16,0.927,0.9,7.71,0.913
+PAY,10–12 November 2025,daily means,"solar, direct beam",3,39.17,0.09,20.05,0.398,,,
+PAY,10–12 November 2025,daily means,"solar, diffuse",3,47.38,-2.32,13.51,-0.61,,,
+PAY,10–12 November 2025,daily means,longwave down,3,286.99,1.36,6.57,0.948,-0.05,7.33,0.93
+PSU,ALL,all hours,"solar, total",141,228.19,42.36,153.67,0.803,45.72,162.68,0.779
+PSU,ALL,all hours,"solar, direct beam",141,106.03,34.58,176.07,0.542,,,
+PSU,ALL,all hours,"solar, diffuse",141,122.15,7.78,76.1,0.788,,,
+PSU,ALL,all hours,longwave down,288,305.82,-15.6,30.24,0.914,-19.49,33.15,0.915
+PSU,ALL,steady sunshine,"solar, total",7,520.73,-11.25,11.69,1.0,-30.38,33.12,0.998
+PSU,ALL,steady sunshine,"solar, direct beam",7,449.75,-27.67,28.06,1.0,,,
+PSU,ALL,steady sunshine,"solar, diffuse",7,70.98,16.43,16.6,0.993,,,
+PSU,ALL,steady sunshine,longwave down,5,220.55,5.22,5.35,0.629,-1.61,2.19,-0.29
+PSU,ALL,daily means,"solar, total",12,111.79,20.67,52.34,0.878,22.33,52.17,0.881
+PSU,ALL,daily means,"solar, direct beam",12,51.91,16.93,58.92,0.616,,,
+PSU,ALL,daily means,"solar, diffuse",12,59.87,3.74,19.98,0.922,,,
+PSU,ALL,daily means,longwave down,12,305.82,-15.6,24.3,0.956,-19.49,27.92,0.956
+PSU,10–12 November 2025,all hours,"solar, total",30,113.13,155.03,191.94,0.68,162.2,201.77,0.642
+PSU,10–12 November 2025,all hours,"solar, direct beam",30,5.75,184.59,222.74,0.137,,,
+PSU,10–12 November 2025,all hours,"solar, diffuse",30,107.38,-29.56,54.56,0.755,,,
+PSU,10–12 November 2025,all hours,longwave down,72,291.99,-35.21,41.86,0.587,-41.22,46.79,0.618
+PSU,10–12 November 2025,daily means,"solar, total",3,47.22,64.51,67.98,-0.972,67.53,70.72,-0.98
+PSU,10–12 November 2025,daily means,"solar, direct beam",3,2.4,76.91,79.45,-0.57,,,
+PSU,10–12 November 2025,daily means,"solar, diffuse",3,44.82,-12.4,12.66,0.928,,,
+PSU,10–12 November 2025,daily means,longwave down,3,291.99,-35.21,36.04,0.86,-41.22,42.09,0.858
+PSU,10–12 January 2026,all hours,"solar, total",30,122.6,44.87,69.13,0.922,49.98,81.55,0.901
+PSU,10–12 January 2026,all hours,"solar, direct beam",30,35.56,52.09,99.7,0.609,,,
+PSU,10–12 January 2026,all hours,"solar, diffuse",30,87.04,-7.23,51.38,0.726,,,
+PSU,10–12 January 2026,all hours,longwave down,72,280.15,-19.43,32.1,0.757,-23.43,35.2,0.764
+PSU,10–12 January 2026,daily means,"solar, total",3,51.15,18.63,21.57,0.945,20.76,24.75,0.925
+PSU,10–12 January 2026,daily means,"solar, direct beam",3,14.82,21.71,29.98,0.576,,,
+PSU,10–12 January 2026,daily means,"solar, diffuse",3,36.33,-3.07,10.73,0.782,,,
+PSU,10–12 January 2026,daily means,longwave down,3,280.15,-19.43,25.4,0.922,-23.43,28.92,0.931
+PSU,1–3 March 2026,all hours,"solar, total",36,232.33,29.08,92.47,0.932,20.15,110.66,0.893
+PSU,1–3 March 2026,all hours,"solar, direct beam",36,133.08,7.81,136.64,0.795,,,
+PSU,1–3 March 2026,all hours,"solar, diffuse",36,99.25,21.27,84.43,0.686,,,
+PSU,1–3 March 2026,all hours,longwave down,72,263.29,-8.7,23.01,0.851,-14.01,24.71,0.865
+PSU,1–3 March 2026,steady sunshine,"solar, total",5,559.06,-9.57,9.69,1.0,-33.67,36.59,0.999
+PSU,1–3 March 2026,steady sunshine,"solar, direct beam",5,497.25,-26.01,26.17,1.0,,,
+PSU,1–3 March 2026,steady sunshine,"solar, diffuse",5,61.81,16.44,16.56,0.996,,,
+PSU,1–3 March 2026,steady sunshine,longwave down,5,220.55,5.22,5.35,0.629,-1.61,2.19,-0.29
+PSU,1–3 March 2026,daily means,"solar, total",3,116.22,14.49,27.42,0.945,10.02,29.97,0.916
+PSU,1–3 March 2026,daily means,"solar, direct beam",3,66.54,3.91,26.66,0.953,,,
+PSU,1–3 March 2026,daily means,"solar, diffuse",3,49.68,10.58,20.3,0.791,,,
+PSU,1–3 March 2026,daily means,longwave down,3,263.29,-8.7,14.42,0.973,-14.01,17.21,0.985
+PSU,10–12 July 2026,all hours,"solar, total",45,371.96,-23.82,198.51,0.767,-14.31,203.85,0.75
+PSU,10–12 July 2026,all hours,"solar, direct beam",45,198.21,-55.69,206.16,0.59,,,
+PSU,10–12 July 2026,all hours,"solar, diffuse",45,173.73,31.89,93.26,0.839,,,
+PSU,10–12 July 2026,all hours,longwave down,72,387.87,0.92,18.57,0.41,0.7,18.9,0.339
+PSU,10–12 July 2026,steady sunshine,"solar, total",2,424.9,-15.42,15.6,,-22.15,22.19,
+PSU,10–12 July 2026,steady sunshine,"solar, direct beam",2,331.01,-31.81,32.3,,,,
+PSU,10–12 July 2026,steady sunshine,"solar, diffuse",2,93.89,16.38,16.71,,,,
+PSU,10–12 July 2026,daily means,"solar, total",3,232.56,-14.96,71.55,0.969,-9.0,66.15,0.981
+PSU,10–12 July 2026,daily means,"solar, direct beam",3,123.88,-34.8,77.22,0.638,,,
+PSU,10–12 July 2026,daily means,"solar, diffuse",3,108.66,19.85,30.17,1.0,,,
+PSU,10–12 July 2026,daily means,longwave down,3,387.87,0.92,14.48,-0.323,0.7,14.62,-0.523
+SXF,ALL,all hours,"solar, total",140,349.42,-16.82,76.65,0.957,-13.39,83.06,0.949
+SXF,ALL,all hours,"solar, direct beam",137,233.46,-30.56,125.07,0.866,,,
+SXF,ALL,all hours,"solar, diffuse",140,119.7,13.08,69.07,0.86,,,
+SXF,ALL,all hours,longwave down,287,282.61,-5.08,20.06,0.956,-6.97,21.85,0.955
+SXF,ALL,steady sunshine,"solar, total",39,535.97,-4.59,9.33,0.999,-1.25,23.14,0.996
+SXF,ALL,steady sunshine,"solar, direct beam",39,462.86,-4.7,15.8,0.998,,,
+SXF,ALL,steady sunshine,"solar, diffuse",39,73.12,0.11,9.99,0.865,,,
+SXF,ALL,steady sunshine,longwave down,36,322.45,-0.29,4.71,0.998,-1.57,6.95,0.998
+SXF,ALL,daily means,"solar, total",11,169.51,-6.84,24.63,0.972,-4.6,24.42,0.971
+SXF,ALL,daily means,"solar, direct beam",9,71.3,-14.4,41.73,0.264,,,
+SXF,ALL,daily means,"solar, diffuse",11,56.29,5.62,21.0,0.931,,,
+SXF,ALL,daily means,longwave down,11,287.58,-5.48,10.8,0.991,-7.01,13.39,0.991
+SXF,10–12 November 2025,all hours,"solar, total",30,284.58,-10.43,44.04,0.969,-0.98,42.86,0.972
+SXF,10–12 November 2025,all hours,"solar, direct beam",30,183.94,7.11,107.67,0.75,,,
+SXF,10–12 November 2025,all hours,"solar, diffuse",30,100.65,-17.54,77.98,0.542,,,
+SXF,10–12 November 2025,all hours,longwave down,72,254.71,-5.88,21.89,0.668,-9.0,23.69,0.654
+SXF,10–12 November 2025,steady sunshine,"solar, total",7,383.21,7.14,8.82,0.999,15.72,34.33,0.95
+SXF,10–12 November 2025,steady sunshine,"solar, direct beam",7,323.0,8.61,11.04,0.999,,,
+SXF,10–12 November 2025,steady sunshine,"solar, diffuse",7,60.21,-1.46,3.93,0.934,,,
+SXF,10–12 November 2025,steady sunshine,longwave down,7,260.84,-5.77,6.18,0.985,-10.07,10.41,0.963
+SXF,10–12 November 2025,daily means,"solar, total",3,118.62,-4.39,9.99,0.579,-0.33,7.76,0.538
+SXF,10–12 November 2025,daily means,"solar, direct beam",3,76.64,2.96,28.14,0.237,,,
+SXF,10–12 November 2025,daily means,"solar, diffuse",3,41.98,-7.35,21.64,0.435,,,
+SXF,10–12 November 2025,daily means,longwave down,3,254.71,-5.88,8.84,0.997,-9.0,12.47,0.993
+SXF,10–12 January 2026,all hours,"solar, total",30,229.89,-19.38,70.01,0.905,-25.11,77.02,0.889
+SXF,10–12 January 2026,all hours,"solar, direct beam",30,161.66,-18.66,97.14,0.754,,,
+SXF,10–12 January 2026,all hours,"solar, diffuse",30,68.24,-0.72,38.11,0.683,,,
+SXF,10–12 January 2026,all hours,longwave down,72,234.15,-4.47,19.14,0.876,-7.9,19.86,0.894
+SXF,10–12 January 2026,steady sunshine,"solar, total",6,372.63,-11.22,14.12,0.995,-15.6,15.88,0.999
+SXF,10–12 January 2026,steady sunshine,"solar, direct beam",6,314.71,-11.0,14.29,0.993,,,
+SXF,10–12 January 2026,steady sunshine,"solar, diffuse",6,57.93,-0.23,1.17,0.985,,,
+SXF,10–12 January 2026,steady sunshine,longwave down,6,189.15,2.51,5.82,0.032,-4.19,7.08,0.005
+SXF,10–12 January 2026,daily means,"solar, total",3,95.82,-8.11,15.47,0.341,-10.49,18.04,0.29
+SXF,10–12 January 2026,daily means,"solar, direct beam",3,67.36,-7.78,14.55,0.798,,,
+SXF,10–12 January 2026,daily means,"solar, diffuse",3,28.46,-0.33,0.94,0.995,,,
+SXF,10–12 January 2026,daily means,longwave down,3,234.15,-4.47,6.3,0.99,-7.9,8.21,0.997
+SXF,1–3 March 2026,all hours,"solar, total",35,278.39,11.77,100.43,0.88,12.26,114.66,0.842
+SXF,1–3 March 2026,all hours,"solar, direct beam",35,111.39,-31.37,136.17,0.52,,,
+SXF,1–3 March 2026,all hours,"solar, diffuse",35,167.0,43.14,77.12,0.903,,,
+SXF,1–3 March 2026,all hours,longwave down,71,266.33,-14.01,26.6,0.854,-18.19,29.12,0.847
+SXF,1–3 March 2026,steady sunshine,"solar, total",4,401.15,-13.33,15.11,1.0,-43.4,43.41,1.0
+SXF,1–3 March 2026,steady sunshine,"solar, direct beam",4,321.32,-31.07,36.94,0.989,,,
+SXF,1–3 March 2026,steady sunshine,"solar, diffuse",4,79.84,17.74,22.32,0.997,,,
+SXF,1–3 March 2026,steady sunshine,longwave down,1,222.55,3.21,3.21,,-3.56,3.56,
+SXF,1–3 March 2026,daily means,"solar, total",2,115.83,20.26,20.85,,22.77,23.74,
+SXF,1–3 March 2026,daily means,"solar, direct beam",2,33.85,-4.24,25.29,,,,
+SXF,1–3 March 2026,daily means,"solar, diffuse",2,81.98,24.5,31.64,,,,
+SXF,1–3 March 2026,daily means,longwave down,2,285.87,-20.51,20.52,,-23.78,23.85,
+SXF,10–12 July 2026,all hours,"solar, total",45,527.59,-41.59,76.63,0.977,-33.81,77.85,0.973
+SXF,10–12 July 2026,all hours,"solar, direct beam",42,421.83,-65.29,143.36,0.915,,,
+SXF,10–12 July 2026,all hours,"solar, diffuse",45,129.92,19.33,72.07,0.901,,,
+SXF,10–12 July 2026,all hours,longwave down,72,375.01,3.92,7.84,0.891,7.06,10.54,0.845
+SXF,10–12 July 2026,steady sunshine,"solar, total",22,653.64,-4.92,5.79,1.0,4.92,12.77,0.999
+SXF,10–12 July 2026,steady sunshine,"solar, direct beam",22,573.5,-2.42,10.0,0.999,,,
+SXF,10–12 July 2026,steady sunshine,"solar, diffuse",22,80.14,-2.5,9.0,0.782,,,
+SXF,10–12 July 2026,steady sunshine,longwave down,22,382.94,0.53,3.79,0.953,1.94,5.51,0.921
+SXF,10–12 July 2026,daily means,"solar, total",3,329.86,-26.1,39.94,1.0,-21.24,37.75,1.0
+SXF,10–12 July 2026,daily means,"solar, direct beam",1,142.02,-106.68,106.68,,,,
+SXF,10–12 July 2026,daily means,"solar, diffuse",3,81.32,11.97,21.92,1.0,,,
+SXF,10–12 July 2026,daily means,longwave down,3,375.01,3.92,5.38,0.874,7.06,7.41,0.768
+TAM,ALL,all hours,"solar, total",39,425.5,103.82,179.21,0.917,124.17,196.06,0.911
+TAM,ALL,all hours,"solar, diffuse",57,42.92,76.55,139.71,0.581,,,
+TAM,ALL,all hours,longwave down,216,341.73,-16.9,22.06,0.95,-22.33,26.67,0.947
+TAM,ALL,daily means,longwave down,9,341.73,-16.9,18.05,0.992,-22.33,23.15,0.993
+TAM,10–12 July 2026,all hours,"solar, total",39,425.5,103.82,179.21,0.917,124.17,196.06,0.911
+TAM,10–12 July 2026,all hours,"solar, diffuse",13,27.35,64.02,104.91,0.545,,,
+TAM,10–12 July 2026,all hours,longwave down,72,399.54,-22.96,26.37,0.787,-28.51,31.63,0.746
+TAM,10–12 July 2026,daily means,longwave down,3,399.54,-22.96,23.05,0.937,-28.51,28.58,0.885
+TAM,10–12 November 2025,all hours,"solar, diffuse",27,49.79,122.01,188.79,0.635,,,
+TAM,10–12 November 2025,all hours,longwave down,72,310.9,-14.8,21.48,0.421,-20.61,26.04,0.396
+TAM,10–12 November 2025,daily means,longwave down,3,310.9,-14.8,16.49,-0.429,-20.61,21.62,-0.389
+TAM,10–12 January 2026,all hours,"solar, diffuse",17,43.92,13.94,20.49,0.989,,,
+TAM,10–12 January 2026,all hours,longwave down,72,314.75,-12.95,17.4,0.893,-17.87,21.32,0.884
+TAM,10–12 January 2026,daily means,longwave down,3,314.75,-12.95,13.22,1.0,-17.87,17.99,1.0
+TOR,ALL,all hours,"solar, total",24,29.33,5.0,15.79,0.673,4.12,16.63,0.609
+TOR,ALL,all hours,"solar, direct beam",24,0.01,6.55,9.41,0.079,,,
+TOR,ALL,all hours,"solar, diffuse",24,29.32,-1.54,14.5,0.614,,,
+TOR,ALL,all hours,longwave down,72,345.44,-23.61,24.48,0.699,-23.21,24.02,0.734
+TOR,ALL,daily means,"solar, total",3,9.79,1.65,3.75,-0.997,1.37,3.81,-0.998
+TOR,ALL,daily means,"solar, direct beam",3,0.0,2.18,2.62,-0.204,,,
+TOR,ALL,daily means,"solar, diffuse",3,9.79,-0.53,3.5,-0.73,,,
+TOR,ALL,daily means,longwave down,3,345.44,-23.61,23.63,0.998,-23.21,23.25,1.0
+TOR,10–12 November 2025,all hours,"solar, total",24,29.33,5.0,15.79,0.673,4.12,16.63,0.609
+TOR,10–12 November 2025,all hours,"solar, direct beam",24,0.01,6.55,9.41,0.079,,,
+TOR,10–12 November 2025,all hours,"solar, diffuse",24,29.32,-1.54,14.5,0.614,,,
+TOR,10–12 November 2025,all hours,longwave down,72,345.44,-23.61,24.48,0.699,-23.21,24.02,0.734
+TOR,10–12 November 2025,daily means,"solar, total",3,9.79,1.65,3.75,-0.997,1.37,3.81,-0.998
+TOR,10–12 November 2025,daily means,"solar, direct beam",3,0.0,2.18,2.62,-0.204,,,
+TOR,10–12 November 2025,daily means,"solar, diffuse",3,9.79,-0.53,3.5,-0.73,,,
+TOR,10–12 November 2025,daily means,longwave down,3,345.44,-23.61,23.63,0.998,-23.21,23.25,1.0
+LIM,ALL,all hours,"solar, total",45,536.61,17.29,25.04,0.999,26.87,34.72,0.999
+LIM,ALL,all hours,"solar, direct beam",45,433.77,21.11,39.61,0.996,,,
+LIM,ALL,all hours,"solar, diffuse",45,102.84,-3.81,25.01,0.877,,,
+LIM,ALL,steady sunshine,"solar, total",22,733.23,22.46,26.15,0.999,37.32,38.95,0.999
+LIM,ALL,steady sunshine,"solar, direct beam",22,615.25,20.71,38.07,0.994,,,
+LIM,ALL,steady sunshine,"solar, diffuse",22,117.98,1.75,19.95,0.61,,,
+LIM,ALL,daily means,"solar, total",3,335.42,10.77,11.32,0.866,16.75,17.14,0.878
+LIM,ALL,daily means,"solar, direct beam",3,271.1,13.19,13.38,0.974,,,
+LIM,ALL,daily means,"solar, diffuse",3,64.32,-2.42,4.63,-0.096,,,
+LIM,10–12 July 2026,all hours,"solar, total",45,536.61,17.29,25.04,0.999,26.87,34.72,0.999
+LIM,10–12 July 2026,all hours,"solar, direct beam",45,433.77,21.11,39.61,0.996,,,
+LIM,10–12 July 2026,all hours,"solar, diffuse",45,102.84,-3.81,25.01,0.877,,,
+LIM,10–12 July 2026,steady sunshine,"solar, total",22,733.23,22.46,26.15,0.999,37.32,38.95,0.999
+LIM,10–12 July 2026,steady sunshine,"solar, direct beam",22,615.25,20.71,38.07,0.994,,,
+LIM,10–12 July 2026,steady sunshine,"solar, diffuse",22,117.98,1.75,19.95,0.61,,,
+LIM,10–12 July 2026,daily means,"solar, total",3,335.42,10.77,11.32,0.866,16.75,17.14,0.878
+LIM,10–12 July 2026,daily means,"solar, direct beam",3,271.1,13.19,13.38,0.974,,,
+LIM,10–12 July 2026,daily means,"solar, diffuse",3,64.32,-2.42,4.63,-0.096,,,

@@ -1,0 +1,42 @@
+name: CI
+on:
+  push: { branches: [main], tags: ["v*"] }
+  pull_request:
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy: { matrix: { os: [ubuntu-latest, macos-latest, windows-latest] } }
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install stable --profile minimal && rustup default stable
+      - run: cargo test --release -p aktina
+      # The bundled netCDF library needs a C compiler and cmake, which these images have.
+      - run: cargo test --release -p aktina-app
+        if: runner.os != 'Windows'
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install maturin pytest xarray numpy
+      - run: maturin build --release -o dist
+        working-directory: python
+      - run: pip install python/dist/*.whl && pytest python/tests
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [test, python]
+    runs-on: ${{ matrix.os }}
+    strategy: { matrix: { os: [ubuntu-22.04, macos-latest] } }
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install stable --profile minimal && rustup default stable
+      - run: cargo build --release -p aktina-app
+      - uses: PyO3/maturin-action@v1
+        with: { working-directory: python, args: --release -o dist, manylinux: auto }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: aktina-${{ matrix.os }}
+          path: |
+            target/release/aktina
+            python/dist/*.whl

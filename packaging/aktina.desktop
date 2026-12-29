@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=aktina
+Comment=Solar radiation at the surface and top of the atmosphere
+Exec=aktina
+Icon=aktina
+Categories=Science;Education;

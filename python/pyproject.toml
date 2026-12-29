@@ -1,0 +1,21 @@
+[build-system]
+requires = ["maturin>=1.7,<2"]
+build-backend = "maturin"
+
+[project]
+name = "aktina"
+description = "Solar and longwave radiation from satellite and reanalysis data, built on ecRad and RTE+RRTMGP"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "BSD-3-Clause AND Apache-2.0"
+authors = [{ name = "Michail Stamatis" }]
+dependencies = ["numpy>=1.24"]
+dynamic = ["version"]
+[project.optional-dependencies]
+xarray = ["xarray"]
+test = ["pytest", "xarray"]
+
+[tool.maturin]
+python-source = "python"
+module-name = "aktina._core"
+features = ["pyo3/extension-module"]
