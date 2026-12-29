@@ -6,7 +6,11 @@
 **Computes solar (shortwave) and thermal (longwave) radiation at the ground and at the top of the atmosphere, from satellite
 and reanalysis files.**
 You give it netCDF files with clouds, aerosol, water vapour and albedo. It gives you netCDF maps of radiation, from
-hourly to monthly. Written in Rust. *(ακτίνα: ray, beam.)*
+hourly to monthly. Written in Rust, based on already existing open-source radiation codes. *(ακτίνα: ray, beam.)*
+
+- How to cite: Stamatis, M. (2026). aktina [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25772499
+- Technical review: https://mixstam1821.github.io/aktina/aktina-paper.html
+- Interactive validation against BSRN ground stations: https://mixstam1821.github.io/aktina/validation/#station=ALL&period=ALL&quantity=global&sky=sun
 
 ![Solar and thermal radiation in one column of air](docs/images/atmosphere.svg)
 
