@@ -1,12 +1,24 @@
 cff-version: 1.2.0
-message: Please cite this software together with Pincus et al. (2019), whose scheme it implements.
+message: "Please cite this software together with Hogan and Matricardi (2022) and Pincus et al. (2019), whose gas tables and code it builds on."
 title: "aktina: fast solar and thermal radiative transfer for satellite and reanalysis data"
 version: 0.6.1
+date-released: 2026-12-30
 license: BSD-3-Clause
+doi: 10.5281/zenodo.25772499
+repository-code: "https://github.com/mixstam1821/aktina"
 authors:
   - family-names: Stamatis
     given-names: Michail
+    orcid: "https://orcid.org/0000-0002-2008-637X"
 references:
+  - type: article
+    title: "A tool for generating fast k-distribution gas-optics models for weather and climate applications"
+    authors:
+      - {family-names: Hogan, given-names: Robin J.}
+      - {family-names: Matricardi, given-names: Marco}
+    year: 2022
+    journal: Journal of Advances in Modeling Earth Systems
+    doi: 10.1029/2022MS003033
   - type: article
     title: "Balancing Accuracy, Efficiency, and Flexibility in Radiation Calculations for Dynamical Models"
     authors:
