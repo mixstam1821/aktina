@@ -3,8 +3,7 @@
   <img src="docs/images/aktina-logo.svg" alt="aktina" height="90">
 </picture></h1>
 
-**Computes solar (shortwave) and thermal (longwave) radiation at the ground and at the top of the atmosphere, from satellite
-and reanalysis files.**
+**Radiative transfer model for solar (shortwave) and thermal (longwave) radiation, at the ground and at the top of the atmosphere. Built on ECMWF's ecRad and RTE+RRTMGP.**
 You give it netCDF files with clouds, aerosol, water vapour and albedo. It gives you netCDF maps of radiation, from
 hourly to monthly. Written in Rust, based on already existing open-source radiation codes. *(ακτίνα: ray, beam.)*
 
